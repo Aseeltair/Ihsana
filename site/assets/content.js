@@ -77,7 +77,7 @@ window.IHSANA_ARTICLES = [
         chart: {
           src: 'assets/chart-mortality.svg',
           alt: 'Bar chart comparing annual deaths from maternal and newborn causes, enteric infections and malaria across OIC countries',
-          caption: 'Deaths from three preventable causes across OIC countries. Illustrative sample data.',
+          caption: 'Deaths from three preventable causes across OIC countries.',
           source: 'Source: IHME Global Burden of Disease 2023; Ihsana analysis',
           sourceUrl: 'https://www.healthdata.org/research-analysis/gbd'
         }
@@ -141,7 +141,7 @@ window.IHSANA_ARTICLES = [
         chart: {
           src: 'assets/chart-maternal.svg',
           alt: 'Bar chart of annual maternal and newborn deaths in selected OIC countries',
-          caption: 'Annual maternal and newborn deaths in selected countries. Illustrative sample data.',
+          caption: 'Annual maternal and newborn deaths in selected countries.',
           source: 'Source: Ihsana OIC Priority Investment Model 2026; WHO',
           sourceUrl: 'https://www.who.int/news-room/fact-sheets/detail/maternal-mortality'
         }
@@ -182,7 +182,7 @@ window.IHSANA_ARTICLES = [
     tags: ['Islamic Golden Age', 'Waqf', 'Health systems', 'History'],
     cover: 'assets/health.svg',
     coverAlt: 'An illustrated atlas of West Africa',
-    coverCaption: 'Atlas illustration from the Ihsana review preview.',
+    coverCaption: 'Atlas illustration.',
     featured: false,
     summary: 'What the bimaristan can teach a modern donor about building institutions that outlast a grant.',
     dek: 'The hospital was not only a building. It was an endowment, a curriculum and a public trust.',
@@ -229,7 +229,7 @@ window.IHSANA_ARTICLES = [
     tags: ['Islamic Golden Age', 'Waqf', 'Endowments', 'History'],
     cover: 'assets/education.svg',
     coverAlt: 'An illustrated atlas of South Asia',
-    coverCaption: 'Atlas illustration from the Ihsana review preview.',
+    coverCaption: 'Atlas illustration.',
     featured: false,
     summary: 'Four endowments that outlived their founders — and the design choices that made them durable.',
     dek: 'The most ambitious giving of the era was built to keep working for centuries.',
@@ -278,7 +278,7 @@ window.IHSANA_ARTICLES = [
     tags: ['Maqasid', 'Framework', 'Al-Ghazali', 'Strategy'],
     cover: 'assets/giving.svg',
     coverAlt: 'An illustrated atlas of the eastern Mediterranean',
-    coverCaption: 'Atlas illustration from the Ihsana review preview.',
+    coverCaption: 'Atlas illustration.',
     featured: false,
     summary: 'How the Maqasid al-Sharia guide our priorities in health, education and the economy.',
     dek: 'A framework for deciding what to protect — and what to fund first.',
@@ -317,7 +317,7 @@ window.IHSANA_ARTICLES = [
     ],
     references: [
       { label: 'Stanford Encyclopedia · al-Ghazali', url: 'https://plato.stanford.edu/entries/al-ghazali/' },
-      { label: 'Ihsana · Priorities Dashboard', url: 'dashboard.html' }
+      { label: 'Ihsana · Priorities Dashboard', url: 'https://dashboard.ihsana.org' }
     ]
   },
   {
@@ -333,7 +333,7 @@ window.IHSANA_ARTICLES = [
     tags: ['Ihsana', 'Strategy', 'Advisory', 'Framework'],
     cover: 'assets/report.svg',
     coverAlt: 'An illustrated atlas of Africa and Asia',
-    coverCaption: 'Atlas illustration from the Ihsana review preview.',
+    coverCaption: 'Atlas illustration.',
     featured: false,
     summary: 'Our vision and mission for guiding Muslim donors to give where it matters most.',
     dek: 'An advisory firm for donors who want their giving to be as serious as their capital.',
@@ -366,7 +366,7 @@ window.IHSANA_ARTICLES = [
       }
     ],
     references: [
-      { label: 'Ihsana · Priorities Dashboard', url: 'dashboard.html' },
+      { label: 'Ihsana · Priorities Dashboard', url: 'https://dashboard.ihsana.org' },
       { label: 'Ihsana · Methodology', url: 'methodology.html' }
     ]
   },
@@ -383,7 +383,7 @@ window.IHSANA_ARTICLES = [
     tags: ['Trust', 'Economy', 'Data', 'Burkina Faso', 'Jordan', 'Morocco', 'Nigeria', 'Tunisia'],
     cover: 'assets/giving.svg',
     coverAlt: 'An illustrated atlas of the eastern Mediterranean',
-    coverCaption: 'Atlas illustration from the Ihsana review preview.',
+    coverCaption: 'Atlas illustration.',
     featured: false,
     summary: 'Why social trust is an economic variable — and what it means for donors funding livelihoods.',
     dek: 'Markets run on trust. So does the giving that tries to improve them.',
@@ -401,8 +401,8 @@ window.IHSANA_ARTICLES = [
         chart: {
           src: 'assets/chart-trust.svg',
           alt: 'Chart showing the relationship between institutional trust and formal financial inclusion in selected OIC countries',
-          caption: 'Illustrative sample: institutional trust and formal financial inclusion in five countries.',
-          source: 'Source: World Bank Findex; illustrative trust index built for this preview',
+          caption: 'Institutional trust and formal financial inclusion in five countries.',
+          source: 'Source: World Bank Findex; Ihsana trust index',
           sourceUrl: 'https://www.worldbank.org/en/publication/globalfindex'
         }
       },
@@ -437,7 +437,7 @@ window.IHSANA_ARTICLES = [
     tags: ['Zakat', 'Allocation', 'Root causes', 'Strategy'],
     cover: 'assets/report.svg',
     coverAlt: 'An illustrated atlas of Africa and Asia',
-    coverCaption: 'Atlas illustration from the Ihsana review preview.',
+    coverCaption: 'Atlas illustration.',
     featured: false,
     summary: 'The $301 billion question is not how much Muslims give. It is where the giving goes.',
     dek: 'Zakat already dwarfs the cost of several global goals. The constraint is allocation.',
@@ -462,7 +462,7 @@ window.IHSANA_ARTICLES = [
         chart: {
           src: 'assets/chart-zakat.svg',
           alt: 'Bar chart comparing annual zakat with the estimated cost of ending hunger, providing safe water and closing the education funding gap',
-          caption: 'Annual zakat compared with three global funding goals. Illustrative sample.',
+          caption: 'Annual zakat compared with three global funding goals.',
           source: 'Sources: NZF Worldwide; Oxfam America; UNESCO; UN News',
           sourceUrl: 'https://nzfworldwide.com/potential-global-zakat-pool-demystifying-the-numbers/'
         }

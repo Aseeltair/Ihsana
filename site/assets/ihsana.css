@@ -4,7 +4,7 @@
   --ink:#14294A; --ink-soft:rgba(20,41,74,.78); --ink-faint:rgba(20,41,74,.7);
   --paper:#F9F5EF; --paper-2:#F1EAE0; --line:rgba(20,41,74,.13);
   --olive:#1E4F8C; --olive-2:#2A63A8; --tint:rgba(30,79,140,.08);
-  --maroon:#A8152E; --maroon-2:#8A0F24;
+  --maroon:#7A1E2C; --maroon-2:#631824;
   --deep:#0F2638; --on-dark:#F6F1EA; --on-dark-soft:rgba(246,241,234,.74); --on-dark-line:rgba(246,241,234,.14);
   --gold:#E9B04A; --data:#9CBDE8;
   --serif:"Lora",Georgia,"Times New Roman",serif;
@@ -17,14 +17,14 @@
     --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.64);
     --paper:#0E1727; --paper-2:#16223A; --line:rgba(241,235,226,.12);
     --olive:#8FB4E8; --olive-2:#B0CBF0; --tint:rgba(143,180,232,.12);
-    --maroon:#D93A52; --maroon-2:#E85A70; --deep:#08101D; color-scheme:dark;
+    --maroon:#B54A5A; --maroon-2:#C45C6B; --deep:#08101D; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.64);
   --paper:#0E1727; --paper-2:#16223A; --line:rgba(241,235,226,.12);
   --olive:#8FB4E8; --olive-2:#B0CBF0; --tint:rgba(143,180,232,.12);
-  --maroon:#D93A52; --maroon-2:#E85A70; --deep:#08101D; color-scheme:dark;
+  --maroon:#B54A5A; --maroon-2:#C45C6B; --deep:#08101D; color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -90,11 +90,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 }
 
 /* page hero */
-.page-hero{position:relative;overflow:hidden;isolation:isolate;padding-block:clamp(64px,9vw,120px) clamp(48px,6vw,80px)}
+.page-hero{position:relative;overflow:hidden;isolation:isolate;padding-block:clamp(32px,5vw,72px) clamp(28px,4vw,56px)}
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;color:var(--olive);text-decoration:none;margin-bottom:clamp(14px,2.4vh,24px)}
+.back-link svg{width:15px;height:15px;transition:transform .2s}
+.back-link:hover svg{transform:translateX(-3px)}
 .page-hero::before,.page-hero::after{content:"";position:absolute;border:1px solid var(--line);border-radius:50%;pointer-events:none;z-index:-1}
 .page-hero::before{width:900px;height:900px;left:-560px;top:-660px}
 .page-hero::after{width:620px;height:620px;right:-380px;bottom:-480px}
-.page-hero h1{font-size:clamp(36px,5.4vw,64px);max-width:20ch}
+.page-hero h1{font-size:clamp(32px,4.2vw,52px);max-width:22ch}
 .page-hero h1 em{font-style:italic;color:var(--olive)}
 .page-hero .lede{margin-top:22px}
 
@@ -283,6 +286,14 @@ footer.site-footer{padding-block:44px 32px;border-top:1px solid var(--line)}
 .foot-meta a{text-decoration:none}
 .foot-meta a:hover{color:var(--ink)}
 @media (max-width:760px){.foot-top{grid-template-columns:1fr 1fr}.foot-top>div:first-child{grid-column:1/-1}}
+/* one footer on every page, same as the homepage: tagline + links in one row, then © and LinkedIn */
+.foot-top:has(.foot-links){grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.foot-top:has(.foot-links) .brand{display:none}
+.foot-top:has(.foot-links) .foot-tag{margin-top:0}
+.foot-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 24px;font-size:15px}
+.foot-links a{text-decoration:none;color:var(--ink-soft)}
+.foot-links a:hover{color:var(--ink)}
+@media (max-width:760px){.foot-top:has(.foot-links){grid-template-columns:1fr}.foot-links{justify-content:flex-start}}
 
 /* image viewer */
 .viewer{border:0;border-radius:18px;padding:0;max-width:min(1000px,94vw);background:var(--paper);color:var(--ink)}
@@ -293,3 +304,5 @@ footer.site-footer{padding-block:44px 32px;border-top:1px solid var(--line)}
 .viewer figure{margin:0;padding:16px}
 .viewer img{display:block;width:100%;background:#fff;border-radius:10px}
 .viewer figcaption{font-size:13.5px;color:var(--ink-faint);margin-top:10px}
+
+@media (max-width:640px){.foot-links a,.foot-meta a,.back-link,.link-arrow,.ab-card a,.how-steps a,.ins-foot a{display:inline-flex;align-items:center;min-height:44px}.foot-links{gap:0 22px}}

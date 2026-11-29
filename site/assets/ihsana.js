@@ -39,9 +39,9 @@
   const start=$('[data-start-here]');
   if(start){
     start.innerHTML=[
-      {n:'1 · Who we are',id:'who-is-ihsana',t:'Who is Ihsana?',s:'Our vision and mission for guiding Muslim donors to give where it matters most.'},
+      {n:'1 · Who we are',id:'who-is-ihsana',href:'about.html',t:'Who is Ihsana?',s:'Our vision and mission for guiding Muslim donors to give where it matters most.'},
       {n:'2 · Our framework',id:'five-maqasid',t:'The five Maqasid and our priorities',s:'How the Maqasid al-Sharia guide our priorities in health, education and the economy.'}
-    ].map(c=>'<a class="start-card" href="article.html?id='+c.id+'"><span class="n">'+esc(c.n)+'</span><h3>'+esc(c.t)+'</h3><p>'+esc(c.s)+'</p><span class="link-arrow">Read the article '+ARROW+'</span></a>').join('');
+    ].map(c=>'<a class="start-card" href="'+(c.href||'article.html?id='+c.id)+'"><span class="n">'+esc(c.n)+'</span><h3>'+esc(c.t)+'</h3><p>'+esc(c.s)+'</p><span class="link-arrow">Read the article '+ARROW+'</span></a>').join('');
   }
   const reports=$('[data-reports]'),meta=window.IHSANA_META;
   if(reports&&meta&&meta.report){
@@ -105,7 +105,7 @@
         '<a class="back-link" href="insights.html">'+BACK+'Back to Insights</a>'+
         '<div class="article-head">'+labelsHTML(a)+'<h1>'+esc(a.title)+'</h1>'+(a.dek?'<p class="dek">'+esc(a.dek)+'</p>':'')+
         '<div class="byline"><span>By <strong>'+esc(a.author)+'</strong></span><span><time datetime="'+esc(a.dateISO)+'">'+esc(a.date)+'</time></span><span>'+esc(a.readTime)+' min read</span>'+(a.countries?'<span>Countries: '+esc(a.countries)+'</span>':'')+'</div>'+
-        '<p class="sample-note" style="margin:0">Sample article for local preview · figures and unlinked references are illustrative.</p></div>'+
+        '</div>'+
         (a.cover?'<div class="article-cover">'+coverHTML(a.cover,a.coverAlt,a.type||'Article')+(a.coverCaption?'<p class="cover-caption">'+esc(a.coverCaption)+'</p>':'')+'</div>':'')+
         '</div></header>'+
         '<div class="wrap"><div class="article-body">'+a.sections.map(block).join('')+refs+'</div></div>'+

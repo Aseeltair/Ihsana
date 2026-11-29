@@ -1,6 +1,6 @@
-/* Ihsana preview · sample country data
-   Curated subset of the published Ihsana OIC Priority Investment Model 2026
-   (from the supplied dashboard reference). Illustrative preview only. */
+/* Ihsana country data · from "Ihsana Priorities Dashboard: data for developer" (Countries sheet)
+   58 profiles covering the 57 OIC member states (Palestine shown as Gaza and West Bank),
+   plus US & UK diaspora research. */
 window.IHSANA_COUNTRIES = [
  {
   "name": "",
@@ -8,12 +8,13 @@ window.IHSANA_COUNTRIES = [
   "rank": 1,
   "region": "Levant",
   "income": "Lower-Middle",
+  "score": 100.0,
   "clsKey": "fund",
   "priorities": [
    {
-    "label": "Acute nutrition (emergency)",
+    "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Emergency-level malnutrition; immediate therapeutic feeding for children and mothers."
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Enteric infections",
@@ -21,128 +22,120 @@ window.IHSANA_COUNTRIES = [
     "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
-    "label": "Maternal & child health",
-    "category": "Health",
-    "desc": "Keeping mothers and young children alive amid a collapsed health system."
-   }
-  ],
-  "geo": "Palestine"
- },
- {
-  "name": "Niger",
-  "display": "Niger",
-  "rank": 2,
-  "region": "Sub-Saharan Africa",
-  "income": "Low",
-  "clsKey": "fund",
-  "priorities": [
-   {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "37,625 mothers and newborns die each year"
-   },
-   {
-    "label": "Malaria & tropical disease",
-    "category": "Health",
-    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat.",
-    "stat": "33,517 deaths a year"
-   },
-   {
-    "label": "Enteric infections",
-    "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "29,074 deaths a year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    }
   ],
-  "geo": "Niger"
+  "geo": ""
  },
  {
   "name": "Somalia",
   "display": "Somalia",
-  "rank": 3,
+  "rank": 2,
   "region": "Sub-Saharan Africa",
   "income": "Low",
+  "score": 90.9,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "20,623 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "19,918 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Infectious disease control",
     "category": "Health",
-    "desc": "Preventable infections that spread where clean water, sanitation and basic treatment are scarce.",
-    "stat": "32,932 deaths a year"
+    "desc": "Preventable infections that spread where clean water, sanitation and basic treatment are scarce."
    }
   ],
   "geo": "Somalia"
  },
  {
-  "name": "Chad",
-  "display": "Chad",
-  "rank": 4,
+  "name": "Niger",
+  "display": "Niger",
+  "rank": 3,
   "region": "Sub-Saharan Africa",
   "income": "Low",
+  "score": 89.7,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "29,423 mothers and newborns die each year"
-   },
-   {
-    "label": "Enteric infections",
-    "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "39,171 deaths a year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    },
    {
     "label": "Malaria & tropical disease",
     "category": "Health",
-    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat.",
-    "stat": "9,466 deaths a year"
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    }
   ],
-  "geo": "Chad"
+  "geo": "Niger"
  },
  {
   "name": "Afghanistan",
   "display": "Afghanistan",
-  "rank": 5,
+  "rank": 4,
   "region": "South Asia",
   "income": "Low",
+  "score": 89.0,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "22,294 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    },
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~45% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "4,803 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    }
   ],
   "geo": "Afghanistan"
+ },
+ {
+  "name": "Chad",
+  "display": "Chad",
+  "rank": 5,
+  "region": "Sub-Saharan Africa",
+  "income": "Low",
+  "score": 88.3,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   }
+  ],
+  "geo": "Chad"
  },
  {
   "name": "Mali",
@@ -150,28 +143,107 @@ window.IHSANA_COUNTRIES = [
   "rank": 6,
   "region": "Sub-Saharan Africa",
   "income": "Low",
+  "score": 82.0,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "32,240 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    },
    {
     "label": "Malaria & tropical disease",
     "category": "Health",
-    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat.",
-    "stat": "20,096 deaths a year"
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "14,476 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    }
   ],
   "geo": "Mali"
+ },
+ {
+  "name": "Djibouti",
+  "display": "Djibouti",
+  "rank": 7,
+  "region": "Sub-Saharan Africa",
+  "income": "Low",
+  "score": 80.9,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Childhood nutrition & stunting",
+    "category": "Health",
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
+   }
+  ],
+  "geo": "Djibouti"
+ },
+ {
+  "name": "Burkina Faso",
+  "display": "Burkina Faso",
+  "rank": 8,
+  "region": "Sub-Saharan Africa",
+  "income": "Low",
+  "score": 79.0,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   }
+  ],
+  "geo": "Burkina Faso"
+ },
+ {
+  "name": "Benin",
+  "display": "Benin",
+  "rank": 9,
+  "region": "Sub-Saharan Africa",
+  "income": "Low",
+  "score": 78.2,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "geo": "Benin"
  },
  {
   "name": "Nigeria",
@@ -179,86 +251,350 @@ window.IHSANA_COUNTRIES = [
   "rank": 10,
   "region": "Sub-Saharan Africa",
   "income": "Lower-Middle",
+  "score": 77.1,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "234,040 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    },
    {
     "label": "Malaria & tropical disease",
     "category": "Health",
-    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat.",
-    "stat": "230,232 deaths a year"
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "115,635 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    }
   ],
   "geo": "Nigeria"
  },
  {
+  "name": "Guinea-Bissau",
+  "display": "Guinea-Bissau",
+  "rank": 11,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 76.0,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   }
+  ],
+  "geo": "Guinea-Bissau"
+ },
+ {
+  "name": "Sierra Leone",
+  "display": "Sierra Leone",
+  "rank": 12,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 73.5,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "geo": "Sierra Leone"
+ },
+ {
+  "name": "Mauritania",
+  "display": "Mauritania",
+  "rank": 13,
+  "region": "Sub-Saharan Africa",
+  "income": "Low",
+  "score": 72.4,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   }
+  ],
+  "geo": "Mauritania"
+ },
+ {
+  "name": "Guinea",
+  "display": "Guinea",
+  "rank": 14,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 72.1,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "geo": "Guinea"
+ },
+ {
+  "name": "Mozambique",
+  "display": "Mozambique",
+  "rank": 15,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 71.3,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Infectious disease control",
+    "category": "Health",
+    "desc": "Preventable infections that spread where clean water, sanitation and basic treatment are scarce."
+   }
+  ],
+  "geo": "Mozambique"
+ },
+ {
   "name": "Yemen",
   "display": "Yemen",
-  "rank": 18,
+  "rank": 16,
   "region": "Arabian Peninsula",
   "income": "Low",
+  "score": 69.9,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~49% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "1,191 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "17,826 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    }
   ],
   "geo": "Yemen"
  },
  {
-  "name": "Sudan",
-  "display": "Sudan",
-  "rank": 21,
-  "region": "North Africa",
-  "income": "Low",
+  "name": "Côte d'Ivoire",
+  "display": "Côte d'Ivoire",
+  "rank": 17,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 68.4,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "12,272 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    },
    {
     "label": "Malaria & tropical disease",
     "category": "Health",
-    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat.",
-    "stat": "3,456 deaths a year"
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "geo": "Côte d'Ivoire"
+ },
+ {
+  "name": "Gambia",
+  "display": "Gambia",
+  "rank": 18,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 68.1,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "geo": "Gambia"
+ },
+ {
+  "name": "Cameroon",
+  "display": "Cameroon",
+  "rank": 19,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 65.0,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   }
+  ],
+  "geo": "Cameroon"
+ },
+ {
+  "name": "Sudan",
+  "display": "Sudan",
+  "rank": 20,
+  "region": "North Africa",
+  "income": "Low",
+  "score": 64.8,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
    },
    {
     "label": "Children out of school",
     "category": "Education",
-    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future.",
-    "stat": "~43% of children out of school"
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    }
   ],
   "geo": "Sudan"
+ },
+ {
+  "name": "Togo",
+  "display": "Togo",
+  "rank": 21,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 64.0,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   }
+  ],
+  "geo": "Togo"
+ },
+ {
+  "name": "Uganda",
+  "display": "Uganda",
+  "rank": 22,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 63.9,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Infectious disease control",
+    "category": "Health",
+    "desc": "Preventable infections that spread where clean water, sanitation and basic treatment are scarce."
+   }
+  ],
+  "geo": "Uganda"
  },
  {
   "name": "Pakistan",
@@ -266,54 +602,104 @@ window.IHSANA_COUNTRIES = [
   "rank": 23,
   "region": "South Asia",
   "income": "Lower-Middle",
+  "score": 63.0,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~38% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "53,537 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "194,423 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    }
   ],
   "geo": "Pakistan"
  },
  {
-  "name": "Comoros",
-  "display": "Comoros",
-  "rank": 25,
+  "name": "Senegal",
+  "display": "Senegal",
+  "rank": 24,
   "region": "Sub-Saharan Africa",
   "income": "Lower-Middle",
+  "score": 58.8,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   }
+  ],
+  "geo": "Senegal"
+ },
+ {
+  "name": "Palestine",
+  "display": "West Bank",
+  "rank": 25,
+  "region": "Levant",
+  "income": "Lower-Middle",
+  "score": 56.1,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   },
+   {
+    "label": "Extreme poverty",
+    "category": "Economic",
+    "desc": "Households living below the international extreme poverty line, without enough for food and basic needs."
+   },
+   {
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
+   }
+  ],
+  "geo": "Palestine"
+ },
+ {
+  "name": "Comoros",
+  "display": "Comoros",
+  "rank": 26,
+  "region": "Sub-Saharan Africa",
+  "income": "Lower-Middle",
+  "score": 55.9,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "266 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Infectious disease control",
     "category": "Health",
-    "desc": "Preventable infections that spread where clean water, sanitation and basic treatment are scarce.",
-    "stat": "167 deaths a year"
+    "desc": "Preventable infections that spread where clean water, sanitation and basic treatment are scarce."
    },
    {
     "label": "Malaria & tropical disease",
     "category": "Health",
-    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat.",
-    "stat": "38 deaths a year"
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
    }
   ],
   "geo": "Comoros"
@@ -324,28 +710,53 @@ window.IHSANA_COUNTRIES = [
   "rank": 27,
   "region": "Levant",
   "income": "Lower-Middle",
+  "score": 55.5,
   "clsKey": "fund",
   "priorities": [
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~28% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Children out of school",
     "category": "Education",
-    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future.",
-    "stat": "~26% of children out of school"
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "128 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    }
   ],
   "geo": "Syria"
+ },
+ {
+  "name": "Gabon",
+  "display": "Gabon",
+  "rank": 28,
+  "region": "Sub-Saharan Africa",
+  "income": "Upper-Middle",
+  "score": 53.0,
+  "clsKey": "fund",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Maternal survival",
+    "category": "Health",
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
+   }
+  ],
+  "geo": "Gabon"
  },
  {
   "name": "Indonesia",
@@ -353,25 +764,34 @@ window.IHSANA_COUNTRIES = [
   "rank": 29,
   "region": "Southeast Asia",
   "income": "Lower-Middle",
+  "score": 41.5,
   "clsKey": "maintain",
   "priorities": [
    {
     "label": "Respiratory disease & TB",
     "category": "Health",
-    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols.",
-    "stat": "199,299 deaths a year"
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
    },
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~22% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "52,630 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Regional Inequality & Eastern Province Development"
+   },
+   {
+    "label": "Human Capital & Skills"
+   },
+   {
+    "label": "Energy Subsidy Reform"
    }
   ],
   "geo": "Indonesia"
@@ -382,25 +802,23 @@ window.IHSANA_COUNTRIES = [
   "rank": 30,
   "region": "Levant",
   "income": "Lower-Middle",
+  "score": 41.2,
   "clsKey": "maintain",
   "priorities": [
    {
     "label": "Children out of school",
     "category": "Education",
-    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future.",
-    "stat": "~18% of children out of school"
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    },
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "826 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Youth employment",
     "category": "Economic",
-    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend.",
-    "stat": "~32% youth unemployment"
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    }
   ],
   "geo": "Iraq"
@@ -411,25 +829,23 @@ window.IHSANA_COUNTRIES = [
   "rank": 31,
   "region": "South Asia",
   "income": "Lower-Middle",
+  "score": 35.4,
   "clsKey": "maintain",
   "priorities": [
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "31,841 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~24% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Maternal survival",
     "category": "Health",
-    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap.",
-    "stat": "54,578 mothers and newborns die each year"
+    "desc": "Mothers and newborns still dying around childbirth from causes we know how to prevent; newborn deaths drive most of the toll, and skilled care, safe blood and basic newborn care close much of the gap."
    }
   ],
   "geo": "Bangladesh"
@@ -440,22 +856,210 @@ window.IHSANA_COUNTRIES = [
   "rank": 32,
   "region": "Levant",
   "income": "Upper-Middle",
+  "score": 33.4,
   "clsKey": "maintain",
   "priorities": [
    {
-    "label": "Health System Reconstruction",
-    "category": "Health"
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
-    "label": "Youth Employment & Livelihoods",
-    "category": "Economic"
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    },
    {
-    "label": "Social Protection for Displaced",
-    "category": "Health"
+    "label": "Financial inclusion",
+    "category": "Economic",
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
    }
   ],
   "geo": "Lebanon"
+ },
+ {
+  "name": "Suriname",
+  "display": "Suriname",
+  "rank": 33,
+  "region": "Latin America & Caribbean",
+  "income": "Lower-Middle",
+  "score": 33.3,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
+   },
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "geo": "Suriname"
+ },
+ {
+  "name": "Tajikistan",
+  "display": "Tajikistan",
+  "rank": 34,
+  "region": "Central Asia",
+  "income": "Low",
+  "score": 30.9,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
+   },
+   {
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   }
+  ],
+  "geo": "Tajikistan"
+ },
+ {
+  "name": "Guyana",
+  "display": "Guyana",
+  "rank": 35,
+  "region": "Latin America & Caribbean",
+  "income": "Upper-Middle",
+  "score": 28.0,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Malaria & tropical disease",
+    "category": "Health",
+    "desc": "Malaria and neglected tropical diseases; among the most cost-effective illnesses in the world to prevent and treat."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   },
+   {
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
+   }
+  ],
+  "geo": "Guyana"
+ },
+ {
+  "name": "Libya",
+  "display": "Libya",
+  "rank": 36,
+  "region": "North Africa",
+  "income": "Upper-Middle",
+  "score": 24.1,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   },
+   {
+    "label": "Financial inclusion",
+    "category": "Economic",
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
+   },
+   {
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Health System Reconstruction"
+   },
+   {
+    "label": "Youth Employment & Livelihoods"
+   },
+   {
+    "label": "Social Protection for Displaced"
+   }
+  ],
+  "geo": "Libya"
+ },
+ {
+  "name": "Turkmenistan",
+  "display": "Turkmenistan",
+  "rank": 37,
+  "region": "Central Asia",
+  "income": "Lower-Middle",
+  "score": 21.0,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   },
+   {
+    "label": "Extreme poverty",
+    "category": "Economic",
+    "desc": "Households living below the international extreme poverty line, without enough for food and basic needs."
+   },
+   {
+    "label": "Child survival",
+    "category": "Health",
+    "desc": "Children dying before their fifth birthday from causes that vaccines, oral rehydration and good nutrition prevent."
+   }
+  ],
+  "geo": "Turkmenistan"
+ },
+ {
+  "name": "Malaysia",
+  "display": "Malaysia",
+  "rank": 38,
+  "region": "Southeast Asia",
+  "income": "Upper-Middle",
+  "score": 20.7,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Childhood nutrition & stunting",
+    "category": "Health",
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
+   },
+   {
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   },
+   {
+    "label": "Enteric infections",
+    "category": "Health",
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Skills Development & Education-Labour Market Alignment"
+   },
+   {
+    "label": "Regional Inequality"
+   },
+   {
+    "label": "TVET Reform"
+   }
+  ],
+  "geo": "Malaysia"
  },
  {
   "name": "Egypt",
@@ -463,25 +1067,23 @@ window.IHSANA_COUNTRIES = [
   "rank": 39,
   "region": "North Africa",
   "income": "Lower-Middle",
+  "score": 16.8,
   "clsKey": "maintain",
   "priorities": [
    {
     "label": "Youth employment",
     "category": "Economic",
-    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend.",
-    "stat": "~17% youth unemployment"
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
     "label": "Adult literacy",
     "category": "Education",
-    "desc": "Adults who cannot read or write; foundational literacy underpins access to work, health and civic life.",
-    "stat": "~79% adult literacy"
+    "desc": "Adults who cannot read or write; foundational literacy underpins access to work, health and civic life."
    },
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~13% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    }
   ],
   "geo": "Egypt"
@@ -492,28 +1094,64 @@ window.IHSANA_COUNTRIES = [
   "rank": 40,
   "region": "North Africa",
   "income": "Lower-Middle",
+  "score": 14.7,
   "clsKey": "maintain",
   "priorities": [
    {
     "label": "Youth employment",
     "category": "Economic",
-    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend.",
-    "stat": "~39% youth unemployment"
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
     "label": "Financial inclusion",
     "category": "Economic",
-    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth.",
-    "stat": "~38% have a bank account"
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
    },
    {
     "label": "Children out of school",
     "category": "Education",
-    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future.",
-    "stat": "~4% of children out of school"
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    }
   ],
   "geo": "Tunisia"
+ },
+ {
+  "name": "Azerbaijan",
+  "display": "Azerbaijan",
+  "rank": 41,
+  "region": "Central Asia",
+  "income": "Upper-Middle",
+  "score": 13.6,
+  "clsKey": "maintain",
+  "priorities": [
+   {
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   },
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   },
+   {
+    "label": "Financial inclusion",
+    "category": "Economic",
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Economic Diversification & Private Sector Development"
+   },
+   {
+    "label": "Women's Economic Participation"
+   },
+   {
+    "label": "Non-oil Export Growth"
+   }
+  ],
+  "geo": "Azerbaijan"
  },
  {
   "name": "Morocco",
@@ -521,25 +1159,23 @@ window.IHSANA_COUNTRIES = [
   "rank": 42,
   "region": "North Africa",
   "income": "Lower-Middle",
+  "score": 12.7,
   "clsKey": "maintain",
   "priorities": [
    {
     "label": "Youth employment",
     "category": "Economic",
-    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend.",
-    "stat": "~22% youth unemployment"
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~14% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Financial inclusion",
     "category": "Economic",
-    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth.",
-    "stat": "~44% have a bank account"
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
    }
   ],
   "geo": "Morocco"
@@ -550,51 +1186,120 @@ window.IHSANA_COUNTRIES = [
   "rank": 43,
   "region": "South Asia",
   "income": "Upper-Middle",
+  "score": 11.8,
   "clsKey": "monitor",
   "priorities": [
    {
     "label": "Enteric infections",
     "category": "Health",
-    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty.",
-    "stat": "16 deaths a year"
+    "desc": "Enteric infections are gut infections spread by unsafe water and food. Nearly all the deaths come from diarrhoea, and that so many die from something we can prevent with clean water and treat for pennies is a moral travesty."
    },
    {
     "label": "Childhood nutrition & stunting",
     "category": "Health",
-    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days.",
-    "stat": "~15% of children stunted"
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
    },
    {
     "label": "Youth employment",
     "category": "Economic",
-    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend.",
-    "stat": "~14% youth unemployment"
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    }
   ],
   "geo": "Maldives"
  },
  {
-  "name": "Albania",
-  "display": "Albania",
-  "rank": 46,
-  "region": "Southeast Europe",
-  "income": "Upper-Middle",
+  "name": "Uzbekistan",
+  "display": "Uzbekistan",
+  "rank": 44,
+  "region": "Central Asia",
+  "income": "Lower-Middle",
+  "score": 10.9,
   "clsKey": "monitor",
   "priorities": [
    {
-    "label": "Youth Retention & Brain Drain Reversal",
-    "category": "Economic"
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   }
+  ],
+  "geo": "Uzbekistan"
+ },
+ {
+  "name": "Albania",
+  "display": "Albania",
+  "rank": 45,
+  "region": "Southeast Europe",
+  "income": "Upper-Middle",
+  "score": 9.2,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
-    "label": "Health & Education Workforce Retention",
-    "category": "Health"
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Youth Retention & Brain Drain Reversal"
    },
    {
-    "label": "EU Accession Support",
-    "category": "Economic"
+    "label": "Health & Education Workforce Retention"
+   },
+   {
+    "label": "EU Accession Support"
    }
   ],
   "geo": "Albania"
+ },
+ {
+  "name": "Algeria",
+  "display": "Algeria",
+  "rank": 46,
+  "region": "North Africa",
+  "income": "Lower-Middle",
+  "score": 8.9,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   },
+   {
+    "label": "Financial inclusion",
+    "category": "Economic",
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
+   },
+   {
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
+   }
+  ],
+  "geo": "Algeria"
+ },
+ {
+  "name": "Brunei",
+  "display": "Brunei",
+  "rank": 47,
+  "region": "Southeast Asia",
+  "income": "High",
+  "score": 8.0,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "No urgent funding gap",
+    "category": "Economic",
+    "desc": "A high-income country with the capacity to fund its own priorities. Zakat and sadaqah are better directed to countries in greater need."
+   }
+  ],
+  "geo": "Brunei"
  },
  {
   "name": "Jordan",
@@ -602,25 +1307,23 @@ window.IHSANA_COUNTRIES = [
   "rank": 48,
   "region": "Levant",
   "income": "Lower-Middle",
+  "score": 6.9,
   "clsKey": "monitor",
   "priorities": [
    {
     "label": "Youth employment",
     "category": "Economic",
-    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend.",
-    "stat": "~39% youth unemployment"
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
     "label": "Financial inclusion",
     "category": "Economic",
-    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth.",
-    "stat": "~46% have a bank account"
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
    },
    {
     "label": "Children out of school",
     "category": "Education",
-    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future.",
-    "stat": "~2% of children out of school"
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    }
   ],
   "geo": "Jordan"
@@ -631,6 +1334,7 @@ window.IHSANA_COUNTRIES = [
   "rank": 49,
   "region": "Arabian Peninsula",
   "income": "High",
+  "score": 6.1,
   "clsKey": "monitor",
   "priorities": [
    {
@@ -641,7 +1345,52 @@ window.IHSANA_COUNTRIES = [
   ],
   "otherPriorities": [
    {
-    "label": "Youth Employment & Saudisation"
+    "label": "Sustaining Economic Diversification"
+   },
+   {
+    "label": "Women's Labour Force Participation"
+   },
+   {
+    "label": "Skills Development"
+   }
+  ],
+  "geo": "Saudi Arabia"
+ },
+ {
+  "name": "Kyrgyzstan",
+  "display": "Kyrgyzstan",
+  "rank": 50,
+  "region": "Central Asia",
+  "income": "Lower-Middle",
+  "score": 5.5,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "Childhood nutrition & stunting",
+    "category": "Health",
+    "desc": "Chronic early malnutrition that permanently limits growth and learning; largely reversible with nutrition in the first 1,000 days."
+   }
+  ],
+  "geo": "Kyrgyzstan"
+ },
+ {
+  "name": "Oman",
+  "display": "Oman",
+  "rank": 51,
+  "region": "Arabian Peninsula",
+  "income": "Upper-Middle",
+  "score": 5.0,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Youth Employment & Omanisation"
    },
    {
     "label": "Economic Diversification"
@@ -650,7 +1399,101 @@ window.IHSANA_COUNTRIES = [
     "label": "SME Development"
    }
   ],
-  "geo": "Saudi Arabia"
+  "geo": "Oman"
+ },
+ {
+  "name": "Iran",
+  "display": "Iran",
+  "rank": 52,
+  "region": "Eastern Mediterranean",
+  "income": "Upper-Middle",
+  "score": 4.5,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
+   },
+   {
+    "label": "Financial inclusion",
+    "category": "Economic",
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
+   },
+   {
+    "label": "Extreme poverty",
+    "category": "Economic",
+    "desc": "Households living below the international extreme poverty line, without enough for food and basic needs."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Household Food Security & Poverty Reduction"
+   },
+   {
+    "label": "Women's Economic Participation"
+   },
+   {
+    "label": "Access to Essential Medicines"
+   }
+  ],
+  "geo": "Iran"
+ },
+ {
+  "name": "Kuwait",
+  "display": "Kuwait",
+  "rank": 53,
+  "region": "Arabian Peninsula",
+  "income": "High",
+  "score": 3.9,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "No urgent funding gap",
+    "category": "Economic",
+    "desc": "A high-income country with the capacity to fund its own priorities. Zakat and sadaqah are better directed to countries in greater need."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Youth Employment & Private Sector Reform"
+   },
+   {
+    "label": "Economic Diversification"
+   },
+   {
+    "label": "Public-Private Wage Reform"
+   }
+  ],
+  "geo": "Kuwait"
+ },
+ {
+  "name": "Kazakhstan",
+  "display": "Kazakhstan",
+  "rank": 54,
+  "region": "Central Asia",
+  "income": "Upper-Middle",
+  "score": 3.3,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "Respiratory disease & TB",
+    "category": "Health",
+    "desc": "Tuberculosis and respiratory illness; diagnosable and treatable today with proven, low-cost protocols."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Regional Inequality & Rural Services"
+   },
+   {
+    "label": "Education Quality"
+   },
+   {
+    "label": "Child Poverty Reduction"
+   }
+  ],
+  "geo": "Kazakhstan"
  },
  {
   "name": "Turkey",
@@ -658,22 +1501,65 @@ window.IHSANA_COUNTRIES = [
   "rank": 55,
   "region": "Eastern Mediterranean",
   "income": "Upper-Middle",
+  "score": 3.2,
   "clsKey": "monitor",
   "priorities": [
    {
-    "label": "Regional Inequality & Rural Services",
-    "category": "Economic"
+    "label": "Youth employment",
+    "category": "Economic",
+    "desc": "A young generation ready for work; jobs, skills and enterprise turn a demographic risk into a demographic dividend."
    },
    {
-    "label": "Education Quality",
-    "category": "Education"
+    "label": "Children out of school",
+    "category": "Education",
+    "desc": "Children with no access to schooling; foundational education is one of the highest-return investments a country can make in its future."
    },
    {
-    "label": "Child Poverty Reduction",
-    "category": "Health"
+    "label": "Financial inclusion",
+    "category": "Economic",
+    "desc": "Families locked out of savings, credit and safe transfers; inclusion unlocks resilience, investment and growth."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Youth Employment & NEET Crisis"
+   },
+   {
+    "label": "Women's Labour Force Participation"
+   },
+   {
+    "label": "Skills-Jobs Alignment"
    }
   ],
   "geo": "Turkey"
+ },
+ {
+  "name": "Qatar",
+  "display": "Qatar",
+  "rank": 56,
+  "region": "Arabian Peninsula",
+  "income": "High",
+  "score": 1.1,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "No urgent funding gap",
+    "category": "Economic",
+    "desc": "A high-income country with the capacity to fund its own priorities. Zakat and sadaqah are better directed to countries in greater need."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Private Sector Development & Qatarisation"
+   },
+   {
+    "label": "Migrant Worker Protection"
+   },
+   {
+    "label": "Education-Labour Alignment"
+   }
+  ],
+  "geo": "Qatar"
  },
  {
   "name": "Bahrain",
@@ -681,6 +1567,7 @@ window.IHSANA_COUNTRIES = [
   "rank": 57,
   "region": "Arabian Peninsula",
   "income": "High",
+  "score": 0.8,
   "clsKey": "monitor",
   "priorities": [
    {
@@ -703,11 +1590,40 @@ window.IHSANA_COUNTRIES = [
   "geo": "Bahrain"
  },
  {
+  "name": "United Arab Emirates",
+  "display": "UAE",
+  "rank": 58,
+  "region": "Arabian Peninsula",
+  "income": "High",
+  "score": 0.6,
+  "clsKey": "monitor",
+  "priorities": [
+   {
+    "label": "No urgent funding gap",
+    "category": "Economic",
+    "desc": "A high-income country with the capacity to fund its own priorities. Zakat and sadaqah are better directed to countries in greater need."
+   }
+  ],
+  "otherPriorities": [
+   {
+    "label": "Emiratisation & Private Sector Development"
+   },
+   {
+    "label": "Migrant Worker Protection"
+   },
+   {
+    "label": "Kafala Reform"
+   }
+  ],
+  "geo": "United Arab Emirates"
+ },
+ {
   "name": "United States of America",
   "display": "United States",
-  "rank": 900,
+  "rank": null,
   "region": "Western diaspora · 3.5–4.5M Muslims",
   "income": "High",
+  "score": null,
   "clsKey": "diaspora",
   "priorities": [
    {
@@ -726,14 +1642,15 @@ window.IHSANA_COUNTRIES = [
     "desc": "Women face the most compounded disadvantage — flexible work, anti-discrimination training and childcare have measurable impact and remain underfunded."
    }
   ],
-  "geo": "United States"
+  "geo": "United States of America"
  },
  {
   "name": "United Kingdom",
   "display": "United Kingdom",
-  "rank": 901,
+  "rank": null,
   "region": "Western diaspora · 3.9M Muslims",
   "income": "High",
+  "score": null,
   "clsKey": "diaspora",
   "priorities": [
    {
@@ -757,9 +1674,9 @@ window.IHSANA_COUNTRIES = [
 ];
 
 window.IHSANA_STATUS = {
-  fund:     { label: 'Fund',     hex: '#E0566B', desc: 'Urgent, solvable needs where additional funding can change outcomes now.' },
-  monitor:  { label: 'Monitor',  hex: '#E9B04A', desc: 'Important needs, but the funding case or local capacity needs closer review.' },
-  maintain: { label: 'Maintain', hex: '#8EA3BA', desc: 'Progress is holding; protect gains and improve delivery rather than scale.' },
+  fund:     { label: 'Fund',     hex: '#E0566B', desc: 'Critical need: highest burden, weakest systems, lowest income.' },
+  maintain: { label: 'Maintain', hex: '#E9B04A', desc: 'Significant gaps: targeted investment needed in specific areas.' },
+  monitor:  { label: 'Monitor',  hex: '#CBD5E1', desc: 'Relative stability: systems functioning, gaps manageable.' },
   diaspora: { label: 'Diaspora', hex: '#9CBDE8', desc: 'Muslim communities in Western countries with distinct inclusion priorities.' }
 };
 
@@ -771,16 +1688,11 @@ window.IHSANA_CATEGORY = {
 };
 
 /* Small countries and territories that need a marker point on the globe. */
-window.IHSANA_DOTS = {
-  'Bahrain': [50.55, 26.07],
-  'Comoros': [43.87, -11.88],
-  'Maldives': [73.22, 3.2],
-  'Gaza': [34.39, 31.42]
-};
+window.IHSANA_DOTS = {"Gaza": [34.39, 31.42], "West Bank": [35.25, 31.95], "Comoros": [43.87, -11.88], "Maldives": [73.22, 3.2], "Bahrain": [50.55, 26.07]};
 
 window.IHSANA_META = {
-  sampleLabel: 'Sample dataset · 27 countries',
-  source: 'Ihsana OIC Priority Investment Model 2026 (illustrative subset)',
+  sampleLabel: '58 profiles · 57 OIC member states',
+  source: 'Ihsana OIC Priority Investment Model 2026',
   updated: 'November 2026',
   report: {
     title: 'The State of the Muslim World · Campaign 1',

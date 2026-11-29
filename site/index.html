@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ihsana · Helping Muslim donors give where it matters most</title>
+<title>Ihsana — Philanthropic Capital Allocation for the Muslim World</title>
 <meta name="description" content="Ihsana is an advisory firm helping Muslim philanthropists, family offices and foundations give where it matters most.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
   --ink:#14294A; --ink-soft:rgba(20,41,74,.78); --ink-faint:rgba(20,41,74,.7);
   --paper:#F9F5EF; --paper-2:#F1EAE0; --line:rgba(20,41,74,.13);
   --olive:#1E4F8C; --olive-2:#2A63A8; --sage:#B7C4D6; --tint:rgba(30,79,140,.08);
-  --maroon:#A8152E; --maroon-2:#8A0F24;
+  --maroon:#7A1E2C; --maroon-2:#631824;
   --deep:#0F2638; --on-dark:#F6F1EA; --on-dark-soft:rgba(246,241,234,.74); --on-dark-line:rgba(246,241,234,.14);
   --gold:#E9B04A; --data:#9CBDE8;
   --serif:"Lora",Georgia,"Times New Roman",serif;
@@ -27,14 +27,14 @@
     --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.64);
     --paper:#0E1727; --paper-2:#16223A; --line:rgba(241,235,226,.12);
     --olive:#8FB4E8; --olive-2:#B0CBF0; --sage:#3E5478; --tint:rgba(143,180,232,.12);
-    --maroon:#D93A52; --maroon-2:#E85A70; --deep:#08101D; color-scheme:dark;
+    --maroon:#B54A5A; --maroon-2:#C45C6B; --deep:#08101D; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.64);
   --paper:#0E1727; --paper-2:#16223A; --line:rgba(241,235,226,.12);
   --olive:#8FB4E8; --olive-2:#B0CBF0; --sage:#3E5478; --tint:rgba(143,180,232,.12);
-  --maroon:#D93A52; --maroon-2:#E85A70; --deep:#08101D; color-scheme:dark;
+  --maroon:#B54A5A; --maroon-2:#C45C6B; --deep:#08101D; color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -366,7 +366,7 @@ header:not(.scrolled){border-bottom-color:transparent}
 .hero .eyebrow{color:var(--ink);font-weight:500;letter-spacing:.08em;font-size:clamp(12.5px,.85vw,16px)}
 .hero h1 em{font-style:italic;color:#1E4F8C}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:clamp(12px,1vw,18px);margin-top:clamp(20px,5vh,46px)}
-.hero .btn-primary{box-shadow:0 14px 24px -14px rgba(168,21,46,.7)}
+.hero .btn-primary{box-shadow:0 14px 24px -14px rgba(122,30,44,.55)}
 .hero .btn-ghost{border:2px solid var(--ink);color:var(--ink)}
 .hero .btn-ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 
@@ -405,6 +405,12 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
 @media (max-width:600px){.serve-cards{grid-template-columns:minmax(0,1fr)}}
 /* ===== approach: both ways shown side by side ===== */
 .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.svc-strip{margin-top:20px;background:var(--paper);border-radius:22px;padding:clamp(22px,2.6vw,34px) clamp(24px,3vw,40px)}
+.svc-strip .eyebrow{margin-bottom:16px}
+.svc-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.svc-grid li{align-items:center}
+@media (max-width:860px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
 .paths .path{grid-template-columns:minmax(0,1fr);gap:24px;align-content:start;padding:clamp(24px,3vw,40px)}
 .paths .path-num{font-size:clamp(48px,5vw,72px)}
 .paths .path h3{font-size:clamp(24px,2.4vw,30px)}
@@ -419,6 +425,19 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
 .contact-assure{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14.5px;color:var(--ink-soft)}
 .contact-assure svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--olive)}
 @media (max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
+/* ===== dashboard fits one screen on desktop (header + globe + country card) ===== */
+@media (min-width:901px){
+  .dash.page{min-height:calc(100svh - 72px);display:flex;flex-direction:column;justify-content:center;padding-block:clamp(10px,2vh,40px)}
+  .dash .section-head{margin-bottom:clamp(8px,1.4vh,24px)}
+  .dash .section-head h2{font-size:clamp(26px,min(3.4vw,4.4vh),42px)}
+  .globe-box{width:min(540px,max(260px,calc(100svh - 72px - 6vh - 200px)))}
+  .dash .detail{padding:clamp(14px,2vh,22px);gap:clamp(8px,1.4vh,14px)}
+  .dash .detail h3{font-size:clamp(22px,3.2vh,30px)}
+  .dash .detail ol{gap:clamp(6px,1vh,10px)}
+  .dash .detail li{padding:clamp(6px,1vh,10px) 12px;font-size:14px}
+  .dash .facts{padding:clamp(6px,1vh,12px) 0}
+  .dash-foot{padding-top:clamp(8px,1.4vh,14px)}
+}
 /* ===== mobile & tablet (keep last) ===== */
 @media (max-width:900px){
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:32px}
@@ -455,6 +474,137 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
 .hero h1:first-child{margin-top:0}
 .wheel .seg,.wheel .seg:focus{outline:none}
 .wheel .seg:focus-visible path{stroke:var(--maroon);stroke-width:3}
+
+/* ===== redesign: clarity + shorter mobile ===== */
+.hero-for{margin-top:clamp(18px,3vh,28px);font-size:14px;color:var(--ink-faint)}
+.hero-for b{color:var(--ink-soft);font-weight:600}
+.how{background:var(--paper-2)}
+.how-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.how-steps li{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,2.4vw,28px);display:grid;gap:8px;align-content:start}
+.how-steps .n{width:34px;height:34px;border-radius:50%;background:var(--olive);color:var(--paper);display:grid;place-items:center;font-weight:700;font-size:15px}
+.how-steps h3{font-size:22px}
+.how-steps p{color:var(--ink-soft);font-size:15.5px;line-height:1.55}
+.how-steps a{font-weight:700;font-size:14.5px;color:var(--olive);text-decoration:none;margin-top:4px}
+.how-cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.how-cta small{color:var(--ink-faint);font-size:14px}
+.method{margin-top:clamp(20px,3vh,32px);border:1px solid var(--on-dark-line);border-radius:18px;padding:clamp(18px,2.4vw,28px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px}
+.method h3{font-size:22px;color:var(--on-dark)}
+.method .sub{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--data);font-weight:700}
+.tests{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tests li{background:rgba(255,255,255,.05);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--on-dark-soft);line-height:1.45}
+.tests b{display:block;color:var(--on-dark);font-size:15px;margin-bottom:2px}
+.status-list{margin:12px 0 0;display:grid;gap:8px}
+.status-list div{display:grid;grid-template-columns:12px 1fr;gap:10px;align-items:start;font-size:14px;color:var(--on-dark-soft);line-height:1.45}
+.status-list i{width:10px;height:10px;border-radius:50%;margin-top:6px}
+.status-list b{color:var(--on-dark)}
+.method .link-arrow{color:var(--data);margin-top:14px}
+.svc-more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.svc-more summary::-webkit-details-marker{display:none}
+.svc-more summary::after{content:"+";font-size:22px;color:var(--olive);line-height:1}
+.svc-more[open] summary::after{content:"−"}
+.svc-more[open] summary{margin-bottom:16px}
+.maq-chips{display:none;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:4px;scrollbar-width:none}
+.maq-chips button{flex:none;border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
+.maq-chips button[aria-selected="true"]{background:var(--olive);border-color:var(--olive);color:var(--paper)}
+.swipe{display:none;font-size:13px;color:var(--ink-faint);margin:-6px 0 12px}
+.m-cta{display:none}
+.about-teaser{background:var(--paper-2);padding-block:clamp(48px,6vw,80px)}
+.at-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px}
+.at-head h2{font-size:clamp(28px,3.2vw,40px);margin-top:10px}
+.at-lede{margin-top:12px;color:var(--ink-soft);max-width:56ch}
+.at-cards{margin-top:clamp(20px,3vh,32px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.at-card{display:grid;gap:8px;align-content:start;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.2vw,26px);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+.at-card:hover{border-color:var(--olive);transform:translateY(-2px)}
+.at-k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--olive)}
+.at-card h3{font-size:20px}
+.at-card p{color:var(--ink-soft);font-size:15px;line-height:1.5}
+.at-more{font-weight:700;font-size:14.5px;color:var(--olive)}
+@media (max-width:860px){.at-cards{grid-template-columns:minmax(0,1fr);gap:10px}.at-head .btn{width:100%;justify-content:center}}
+@media (max-width:640px){.at-card{padding:16px}.at-card p{display:none}}
+.teaser{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:20px 40px;align-items:center}
+.teaser h2{font-size:clamp(24px,2.6vw,32px);margin-top:8px}
+.mini-steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.mini-steps li{display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px;font-weight:600;font-size:15px}
+.mini-steps span{width:26px;height:26px;border-radius:50%;background:var(--olive);color:var(--paper);display:grid;place-items:center;font-size:13px;font-weight:700}
+.method-line{margin-top:clamp(16px,2.4vh,24px);font-size:15px;color:var(--on-dark-soft)}
+.method-line b{color:var(--on-dark);font-weight:600}
+.method-line a{color:var(--data);font-weight:700;text-decoration:none;white-space:nowrap}
+@media (max-width:900px){.teaser{grid-template-columns:minmax(0,1fr)}}
+.status-more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between}
+.status-more summary::-webkit-details-marker{display:none}
+.status-more summary::after{content:"+";font-size:18px;line-height:1}
+.status-more[open] summary::after{content:"−"}
+@media (max-width:860px){.how-steps{grid-template-columns:minmax(0,1fr)}.method{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){
+  .wheel{display:none}
+  .maq-chips{display:flex}
+  .maq-nav{display:none}
+}
+@media (max-width:640px){
+  section,.page{padding-block:52px}
+  .page-end{padding-block:0}
+  .page-end .contact{padding-block:52px}
+  .section-head{margin-bottom:20px;gap:12px}
+  .section-head h2{font-size:28px}
+  .section-head .lede{font-size:16px}
+  .how-steps{gap:10px}
+  .how-steps li{grid-template-columns:34px 1fr;column-gap:14px;padding:16px}
+  .how-steps li>*:not(.n){grid-column:2}
+  .how-steps .n{grid-row:span 3}
+  .how-steps h3{font-size:19px}
+  .tests{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .tests li{font-size:13px;padding:10px 12px}
+  .method h3{font-size:20px}
+  .paths{gap:12px}
+  .paths .path{gap:12px}
+  .globe-box{width:min(78%,320px)}
+  .paths .path{padding:20px}
+  .paths .path-num{font-size:40px}
+  .ins-grid,.case-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:none}
+  .ins-grid>*,.ins-grid>:nth-child(3){display:flex;flex:0 0 84%;scroll-snap-align:start}
+  .case-grid>*{flex:0 0 88%;scroll-snap-align:start}
+  .swipe{display:block}
+  .maq-panel .desc{font-size:16px;margin-top:10px}
+  .m-cta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;justify-content:center;align-items:center;min-height:52px;border-radius:999px;background:var(--maroon);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 12px 28px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .3s}
+  .m-cta.show{transform:none}
+  footer{padding-bottom:84px}
+}
+
+@media (max-width:640px){.foot-links a,.foot-meta a,.back-link,.link-arrow,.ab-card a,.how-steps a,.ins-foot a{display:inline-flex;align-items:center;min-height:44px}.foot-links{gap:0 22px}}
+
+/* newsletter: compact band */
+.news{padding-block:clamp(28px,3.2vw,40px)}
+.news .eyebrow{margin-bottom:4px}
+.news h2{font-size:clamp(22px,2.1vw,28px)}
+.news p{margin-top:4px;font-size:15px}
+.news-grid{gap:16px 40px}
+.news input{padding:11px 16px}
+.news .btn{padding:11px 20px}
+@media (max-width:600px){.news{padding-block:28px}.news .eyebrow{display:none}.news p{display:none}.news-grid{gap:14px}}
+
+/* last screen: newsletter + contact + footer fit in one laptop screen */
+@media (min-width:901px){
+  .news{padding-block:20px}
+  .news .eyebrow{display:none}
+  .page-end .contact{padding-block:28px}
+  .contact-grid{gap:48px;align-items:center}
+  .contact h2{font-size:clamp(28px,2.6vw,38px);margin-top:6px}
+  .contact .lede{margin-top:10px;font-size:16px}
+  .contact .card{margin-top:14px;padding:4px 20px}
+  .contact .crow{padding:8px 0}
+  .contact .crow .v{font-size:17px}
+  .contact-form{padding:20px 24px}
+  #contact .cm-form{gap:10px}
+  #contact .cm-form label{gap:5px;font-size:11px}
+  #contact .cm-form input,#contact .cm-form select{padding-top:9px;padding-bottom:9px}
+  #contact .cm-form textarea{min-height:56px;height:56px}
+  #contact .cm-send{padding:12px 20px}
+  #contact .cm-note{font-size:12px}
+  .page-end footer{padding-block:16px}
+  .page-end footer .foot-top{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .page-end footer .foot-tag{font-size:14px}
+  .page-end footer .foot-meta{margin-top:10px;padding-top:10px}
+}
 </style>
 </head>
 <body>
@@ -466,10 +616,10 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h14M3 14h14"/></svg>
     </button>
     <nav class="nav-links" id="navLinks">
+      <a href="about.html">About</a>
       <a href="#dashboard">Priorities Dashboard</a>
-      <a href="#approach">Approach</a>
-      <a href="insights.html">Insights</a>
-      <a href="cases.html">Case Studies</a>
+      <a href="#insights">Insights</a>
+      <a href="#stories">Case Studies</a>
       <a class="btn btn-primary" href="#contact">Request a Consultation</a>
     </nav>
   </div>
@@ -482,13 +632,13 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
     <div class="wrap hero-grid">
       <div>
         <h1>Helping Muslim donors give <em>where it matters most.</em></h1>
-        <p class="lede">Ihsana is an advisory firm for Muslim philanthropists, family offices and foundations. We help you direct zakat and sadaqah with evidence, clear priorities and the Maqasid al-Sharia.</p>
+        <p class="lede">We are an advisory firm that shows Muslim philanthropists where their zakat and sadaqah do the most measurable good, then helps them give there — for benefit in this life and the next.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#contact">Request a Consultation
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           <a class="btn btn-ghost" href="https://dashboard.ihsana.org" target="_blank" rel="noopener">Explore the Priorities Dashboard</a>
         </div>
-        <p class="hero-start">New to Ihsana? <a href="article.html?id=who-is-ihsana">Start here: read Who is Ihsana? <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
+        <p class="hero-for">For <b>family offices</b>, <b>private foundations</b>, <b>high-net-worth donors</b>, <b>wealth advisors</b>, <b>institutions</b> and <b>awqaf</b>.</p>
       </div>
       <figure class="zc" id="zc">
         <div class="zc-tabs" role="tablist" aria-label="Choose a goal">
@@ -510,24 +660,22 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
     </div>
   </section>
 
-  <!-- 2 · WHO WE SERVE -->
-  <section class="serve page">
+  <!-- 2 · ABOUT (teaser; full page: about.html) -->
+  <section class="about-teaser" id="about">
     <div class="wrap">
-      <div class="serve-head rv">
+      <div class="at-head">
         <div>
-          <p class="eyebrow">Who we serve</p>
-          <h2>Built for Muslim givers</h2>
+          <p class="eyebrow">About Ihsana</p>
+          <h2>Who we are, and how we work.</h2>
+          <p class="at-lede">An advisory firm that brings the discipline of serious investing to Muslim giving: evidence first, a clear method, and results you can see.</p>
         </div>
-        <p class="note">We work with a small number of families and institutions whose giving deserves the same discipline they bring to their capital.</p>
+        <a class="btn btn-ghost" href="about.html">About Ihsana <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
       </div>
-      <ul class="serve-cards rv">
-        <li><h3>Family offices</h3><p>Giving that matches the rigour of your investments. We build a multi-generational giving strategy that the whole family can own, and give the next generation a structured way to take part.</p></li>
-        <li><h3>Private foundations</h3><p>Sharper focus for an existing grant portfolio. We review where your grants go today, test them against evidence, and help the board agree on fewer, bigger priorities.</p></li>
-        <li><h3>Ultra-high-net-worth donors</h3><p>A clear thesis for personal giving. We turn your values and your zakat obligation into a short list of high-impact opportunities, with diligence done on each.</p></li>
-        <li><h3>Wealth advisors</h3><p>A specialist partner for clients who ask about Islamic giving. We work alongside you on zakat calculation, governance and where to give, so you can serve the whole client.</p></li>
-        <li><h3>Institutional givers</h3><p>Evidence and coordination at scale. We help corporate and institutional givers align programmes with community priorities and co-invest with peers.</p></li>
-        <li><h3>Endowments &amp; awqaf</h3><p>Governance and strategy for perpetual capital. We help awqaf decide how returns are distributed, measure what they achieve, and keep them true to the founder’s intent.</p></li>
-      </ul>
+      <div class="at-cards">
+        <a class="at-card" href="about.html#how"><span class="at-k">01 · How we work</span><h3>Three steps from intention to impact</h3><p>See the priorities, build your giving thesis, give and measure.</p><span class="at-more">Read more →</span></a>
+        <a class="at-card" href="about.html#methodology"><span class="at-k">02 · Methodology</span><h3>Four tests behind every priority</h3><p>Burden, solvability, readiness and neglect.</p><span class="at-more">Read more →</span></a>
+        <a class="at-card" href="about.html#maqasid"><span class="at-k">03 · Our compass</span><h3>Grounded in the Maqasid al-Sharia</h3><p>Five higher objectives that shape where capital goes.</p><span class="at-more">Read more →</span></a>
+      </div>
     </div>
   </section>
 
@@ -537,9 +685,9 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
       <div class="section-head rv">
         <div>
           <p class="eyebrow">The State of the Muslim World · 2026</p>
-          <h2>See exactly where giving <em>does the most good</em>.</h2>
+          <h2>See exactly where the next dinar <em>does the most good</em>.</h2>
         </div>
-        <p class="lede">Our Priorities Dashboard maps Muslim-majority countries to their three most solvable, most urgent needs — an honest, at-a-glance reading of where to give.</p>
+        <p class="lede">Our interactive Priorities Dashboard maps all 57 Muslim-majority countries to their three most solvable, most urgent needs — an honest, at-a-glance reading of where to give.</p>
       </div>
 
       <div class="dash-ui rv">
@@ -552,7 +700,6 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
             </label>
             <div class="legend" id="legend" role="group" aria-label="Filter by status"></div>
           </div>
-          <p class="g-help"><b>Drag</b> to rotate · <b>+ / −</b> to zoom · <b>Search</b> for a country. Keyboard: focus the globe and use the arrow keys.</p>
         </div>
         <div class="globe-box" id="globeBox">
             <svg id="globe" viewBox="0 0 600 600" role="img" tabindex="0" aria-label="Interactive globe of the countries in the Ihsana priority model. Use the country search or the zoom controls."></svg>
@@ -562,66 +709,11 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
         <aside class="detail" aria-live="polite">
           <div id="detail"></div>
           <div class="dash-foot">
-            <span>Sample dataset · 27 countries from the published model · illustrative preview</span>
             <a class="btn btn-primary" href="https://dashboard.ihsana.org" target="_blank" rel="noopener">Open the Priorities Dashboard <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           </div>
         </aside>
       </div>
-    </div>
-  </section>
-
-  <!-- 4 · OUR APPROACH: the impact gap, and how we close it -->
-  <section class="work page" id="approach">
-    <div class="wrap">
-      <div class="section-head rv">
-        <div>
-          <p class="eyebrow">The impact gap</p>
-          <h2>The capital exists. <em>Direction is missing</em>.</h2>
-        </div>
-        <p class="lede">What holds Muslim giving back is not capital. It is the absence of strategic evidence, disciplined prioritisation and coordination — the same disciplines any serious investor takes for granted. We close that gap in two ways.</p>
-      </div>
-      <div class="paths rv">
-        <article class="path">
-          <div><div class="path-num" aria-hidden="true">01</div><h3>Closing the information gap</h3><p>Our research reaches past the symptoms to the systemic causes of crises — the burdens that emergency aid consistently overlooks. We build the evidence base that turns reactive giving into deliberate, root-cause investment.</p></div>
-          <ol class="steps">
-            <li><span>1</span>Map the need: what is most urgent in each country and sector</li>
-            <li><span>2</span>Find the root causes behind it</li>
-            <li><span>3</span>Review the evidence on what works and what it costs</li>
-            <li><span>4</span>Publish priorities, starting with the State of the Muslim World</li>
-          </ol>
-        </article>
-        <article class="path">
-          <div><div class="path-num" aria-hidden="true">02</div><h3>Closing the allocation gap</h3><p>Through strategic advisory, we guide philanthropists beyond temporary fixes: capital directed to the most solvable priorities, governed with the discipline of an investment thesis.</p></div>
-          <ol class="steps">
-            <li><span>1</span>Giving strategy: what to fund, where, and why</li>
-            <li><span>2</span>Portfolio design, using our country model</li>
-            <li><span>3</span>Diligence and structuring of every partner and grant</li>
-            <li><span>4</span>Impact measurement, reviewed every year</li>
-            <li><span>5</span>Zakat governance: policy, oversight and reporting</li>
-            <li><span>6</span>Convening and co-investment with aligned givers</li>
-          </ol>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5 · ETHICAL COMPASS -->
-  <section class="compass page" id="compass">
-    <div class="wrap">
-      <div class="section-head rv">
-        <div>
-          <p class="eyebrow">Our ethical compass</p>
-          <h2>Grounded in the <em>Maqasid al-Sharia</em>.</h2>
-        </div>
-        <p class="lede">No allocation is value-neutral. Our work is anchored in Imam al-Ghazali’s five higher objectives of the sharia, each translated into the sectors and indicators where capital does the most good.</p>
-      </div>
-      <div class="compass-grid rv">
-        <svg class="wheel" id="wheel" viewBox="0 0 440 440" role="tablist" aria-label="Maqasid al-Sharia"></svg>
-        <div class="maq-panel" id="maqPanel" aria-live="polite"></div>
-      </div>
-      <div class="maq-foot rv">
-        <a class="link-arrow" href="article.html?id=five-maqasid">Read how the five Maqasid shape our priorities <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      </div>
+      <p class="method-line" id="method">Every priority passes four tests: <b>burden</b>, <b>solvability</b>, <b>readiness</b> and <b>neglect</b>. <a href="about.html#methodology">How we rank →</a></p>
     </div>
   </section>
 
@@ -634,12 +726,12 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
           <h2>New research, plainly written.</h2>
         </div>
         <div class="head-actions">
-          <a class="btn btn-ghost" href="assets/ihsana-sample-report-2026.pdf" download>Download our latest report (PDF)</a>
+          <!-- report download hidden until the PDF exists -->
           <a class="link-arrow" href="insights.html">See all articles <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
       </div>
+      <p class="swipe">Swipe to see more →</p>
       <div class="ins-grid rv" id="insGrid"></div>
-      <p class="sample-note rv">Sample articles and report · local preview content</p>
     </div>
   </section>
 
@@ -653,6 +745,7 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
         </div>
         <a class="btn btn-ghost" href="cases.html">See all case studies <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
       </div>
+      <p class="swipe">Swipe to see more →</p>
       <div class="case-grid rv" id="homeCases"></div>
       <p class="sample-note rv">Illustrative sample case studies · figures and quotes are for preview only</p>
     </div>
@@ -664,8 +757,8 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
     <div class="wrap news-grid">
       <div>
         <p class="eyebrow">Stay informed</p>
-        <h2>The best of Ihsana</h2>
-        <p>Occasional research and perspectives on crises across the Muslim world, strategic philanthropy, and priority-based giving.</p>
+        <h2>The best of Ihsana, monthly.</h2>
+        <p>Occasional research and perspectives on strategic Muslim philanthropy. No noise.</p>
       </div>
       <form id="newsForm" novalidate>
         <label for="newsEmail" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
@@ -684,13 +777,12 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
         <h2>Let’s allocate with <em>intention</em>.</h2>
         <p class="lede">We work with a limited number of principals each year. Tell us about your giving, and we’ll arrange a confidential consultation.</p>
         <div class="card">
-          <div class="crow"><div><span class="k">Prefer email?</span><span class="v"><a href="mailto:hassan@ihsana.org">hassan@ihsana.org</a></span></div><button class="copy" data-copy="hassan@ihsana.org">Copy</button></div>
+          <div class="crow"><div><span class="k">Email</span><span class="v"><a href="mailto:hassan@ihsana.org">hassan@ihsana.org</a></span></div><button class="copy" data-copy="hassan@ihsana.org">Copy</button></div>
         </div>
       </div>
       <div class="contact-form rv">
         <!-- assets/consult.js fills this with the consultation form -->
         <div id="contactForm"><p>Email us at <a href="mailto:hassan@ihsana.org">hassan@ihsana.org</a>.</p></div>
-        <p class="contact-assure"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>We reply within two business days. Everything you share stays confidential.</p>
       </div>
       <!-- Static copy of the consultation form so Netlify Forms can detect it on deploy (the visible form is in assets/consult.js) -->
       <form name="consultation" data-netlify="true" netlify-honeypot="website" hidden><input name="name"><input name="email"><input name="organisation"><input name="giver_type"><textarea name="message"></textarea><input name="website"></form>
@@ -704,10 +796,10 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
         <p class="foot-tag">Towards a future where every zakat dinar aligns with a maqsad — and builds a lasting civilisational legacy.</p>
       </div>
       <nav class="foot-links" aria-label="Footer">
+        <a href="about.html">About</a>
         <a href="#dashboard">Priorities Dashboard</a>
-        <a href="#approach">Approach</a>
-        <a href="insights.html">Insights</a>
-        <a href="cases.html">Case Studies</a>
+        <a href="#insights">Insights</a>
+        <a href="#stories">Case Studies</a>
         <a href="methodology.html">Methodology</a>
       </nav>
     </div>
@@ -719,6 +811,7 @@ header .wrap,.hero>.wrap{padding-left:max(clamp(24px,5.5vw,84px),env(safe-area-i
 </footer>
   </div>
 </main>
+<a class="m-cta" id="mCta" href="#contact">Request a Consultation</a>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -735,7 +828,7 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const menuBtn=$('#menuBtn'),links=$('#navLinks');
 menuBtn.onclick=()=>{const o=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)};
 links.onclick=e=>{if(e.target.closest('a')){links.classList.remove('open');menuBtn.setAttribute('aria-expanded',false)}};
-const navMap=[['dashboard','#dashboard'],['approach','#approach'],['insights','insights.html'],['stories','cases.html']];
+const navMap=[['dashboard','#dashboard'],['insights','#insights'],['stories','#stories']];
 function onScroll(){
   const h=document.documentElement, max=h.scrollHeight-h.clientHeight;
   document.querySelector('header').classList.toggle('scrolled',h.scrollTop>8);
@@ -744,6 +837,9 @@ function onScroll(){
   navMap.forEach(([id,href])=>{const r=document.getElementById(id).getBoundingClientRect();if(r.top<160&&r.bottom>160)cur=href});
   $$('.nav-links a').forEach(a=>a.classList.toggle('active',!!cur&&a.getAttribute('href')===cur));
 }
+const mCta=$('#mCta'),heroEl=document.querySelector('.hero'),contactEl=$('#contact');
+function ctaVis(){const past=heroEl.getBoundingClientRect().bottom<0,atC=contactEl.getBoundingClientRect().top<innerHeight;mCta.classList.toggle('show',past&&!atC)}
+addEventListener('scroll',ctaVis,{passive:true});
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* reveal (visible at rest; only below-the-fold items get the lift) */
@@ -811,7 +907,7 @@ if('IntersectionObserver' in window && !reduce){
   }
   function facts(c){
     if(c.clsKey==='diaspora')return `<div><dt>Community</dt><dd>${esc(String(c.region||'').replace(/^Western diaspora\s*[·\-–—]\s*/i,''))}</dd></div><div><dt>Income</dt><dd>${esc(c.income||'')}</dd></div><div><dt>Status</dt><dd>Diaspora</dd></div>`;
-    return `<div><dt>Rank</dt><dd>${c.rank} <small>of 57</small></dd></div><div><dt>Region</dt><dd>${esc(c.region||'')}</dd></div><div><dt>Income</dt><dd>${esc(c.income||'')}</dd></div>`;
+    return `<div><dt>Rank</dt><dd>${c.rank} <small>of ${C.filter(x=>x.clsKey!=='diaspora').length}</small></dd></div><div><dt>Region</dt><dd>${esc(c.region||'')}</dd></div><div><dt>Income</dt><dd>${esc(c.income||'')}</dd></div>`;
   }
   function show(c,fly){
     if(!c)return;sel=c;style();
@@ -848,7 +944,6 @@ if('IntersectionObserver' in window && !reduce){
     e.preventDefault();spinning=false;draw();
   });
   box.addEventListener('pointerenter',()=>{spinning=false});
-  if(matchMedia('(pointer:coarse)').matches)$('.g-help').innerHTML='<b>Swipe sideways</b> to rotate · <b>Tap</b> a country · <b>+ / −</b> to zoom · <b>Search</b> for a country.';
   d3.timer(()=>{if(spinning&&!document.hidden){rot[0]+=.08;draw()}});
 
   const counts={};C.forEach(c=>counts[c.clsKey]=(counts[c.clsKey]||0)+1);
@@ -881,39 +976,6 @@ if('IntersectionObserver' in window && !reduce){
   const M=window.IHSANA_MAQASID||[],ml=k=>{const m=M.find(x=>x.key===k);return m?m.full:k};
   const list=(window.IHSANA_ARTICLES||[]).slice().sort((a,b)=>new Date(b.dateISO)-new Date(a.dateISO)).slice(0,3);
   g.innerHTML=list.map((a,i)=>`<a class="ins-card" href="article.html?id=${encodeURIComponent(a.id)}"><div class="ins-cover">${a.cover?`<img src="${esc(a.cover)}" alt="" loading="lazy">`:''}${i===0?'<span class="ins-new">Latest</span>':''}</div><div class="ins-body"><div class="labels">${(a.maqasid||[]).map(k=>`<span>${esc(ml(k))}</span>`).join('')}<span class="type">${esc(a.type)}</span></div><h3>${esc(a.title)}</h3>${a.countries?`<p>Countries: ${esc(a.countries)}</p>`:''}<span class="ins-more">Read the article →</span></div></a>`).join('');
-})();
-
-/* 7 · ethical compass wheel */
-const MAQ=[
- {en:'Faith',sec:'Religious life and community',fund:'Freedom to worship, community institutions, civil and religious rights',tr:'al-Din',d:'Protecting religious life, learning and the institutions that hold communities together.',ex:['Muslim students & youth','Anti-Islamophobia monitoring','Civil rights & legal defence']},
- {en:'Life',sec:'Health and survival',fund:'Maternal survival, child survival, disease control',tr:'al-Nafs',d:'Protecting life and health, from a mother’s survival in childbirth to a child’s fifth birthday.',ex:['Maternal survival','Child survival (under-5)','Respiratory disease & TB']},
- {en:'Intellect',sec:'Education',fund:'Children in school, literacy, skills and training',tr:'al-Aql',d:'Protecting the mind through education, skills and access to knowledge.',ex:['Children out of school','Education quality','Skills development']},
- {en:'Progeny',sec:'Family and the next generation',fund:'Childhood nutrition, maternal and child health, family stability',tr:'al-Nasl',d:'Protecting families and the next generation, so children grow up healthy and secure.',ex:['Childhood nutrition & stunting','Child poverty reduction','Youth retention']},
- {en:'Wealth',sec:'Economic wellbeing',fund:'Poverty reduction, employment, financial inclusion',tr:'al-Mal',d:'Protecting livelihoods and economic dignity, so people can provide for themselves.',ex:['Women’s economic participation','Youth employment','Economic inclusion & poverty']}
-];
-(function(){
-  const svg=$('#wheel'),panel=$('#maqPanel'),C=220,R1=210,R0=82,N=5;let cur=1;
-  const pt=(r,a)=>[C+r*Math.cos(a),C+r*Math.sin(a)];
-  let h='';
-  MAQ.forEach((m,i)=>{
-    const a0=-Math.PI/2+i*2*Math.PI/N-Math.PI/N, a1=a0+2*Math.PI/N, am=(a0+a1)/2;
-    const [x0,y0]=pt(R1,a0),[x1,y1]=pt(R1,a1),[x2,y2]=pt(R0,a1),[x3,y3]=pt(R0,a0),[tx,ty]=pt((R1+R0)/2,am);
-    h+=`<g class="seg" role="tab" tabindex="0" data-i="${i}" aria-label="${m.en}"><path d="M${x0} ${y0}A${R1} ${R1} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${R0} ${R0} 0 0 0 ${x3} ${y3}Z"/><text x="${tx}" y="${ty}">${m.en}</text></g>`;
-  });
-  h+=`<circle class="hub" cx="${C}" cy="${C}" r="${R0-8}"/><text class="hub-t" x="${C}" y="${C}">Maqasid</text>`;
-  svg.innerHTML=h;
-  function show(i){
-    cur=(i+N)%N;const m=MAQ[cur];
-    $$('#wheel .seg').forEach((g,j)=>{g.classList.toggle('on',j===cur);g.setAttribute('aria-selected',j===cur)});
-    panel.innerHTML=`<div class="fade"><span class="maq-num">Objective ${cur+1} of 5</span><h3>${m.en}</h3><p class="tr">${m.tr}</p><p class="desc">${m.d}</p>
-      <div class="ex"><span class="eyebrow">Related priorities on the dashboard</span><div class="maq-tags">${m.ex.map(x=>`<span>${x}</span>`).join('')}</div></div>
-      <div class="maq-nav"><button aria-label="Previous objective" data-d="-1"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3L5 8l5 5"/></svg></button><button aria-label="Next objective" data-d="1"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3l5 5-5 5"/></svg></button></div>
-      <p class="ghazali">After Imam al-Ghazali’s five higher objectives in <em>al-Mustasfa</em>.</p></div>`;
-  }
-  svg.addEventListener('click',e=>{const g=e.target.closest('.seg');if(g)show(+g.dataset.i)});
-  svg.addEventListener('keydown',e=>{const g=e.target.closest('.seg');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+g.dataset.i)}});
-  panel.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b)show(cur+ +b.dataset.d)});
-  show(cur);
 })();
 
 /* 8 · newsletter */
