@@ -1,7 +1,7 @@
 /* Ihsana · shared styles for the inner pages (Insights, articles, case studies, methodology).
    Tokens, header, buttons, newsletter, contact and footer match the homepage (site/index.html). */
 :root{
-  --ink:#14294A; --ink-soft:rgba(20,41,74,.78); --ink-faint:rgba(20,41,74,.54);
+  --ink:#14294A; --ink-soft:rgba(20,41,74,.78); --ink-faint:rgba(20,41,74,.7);
   --paper:#F9F5EF; --paper-2:#F1EAE0; --line:rgba(20,41,74,.13);
   --olive:#1E4F8C; --olive-2:#2A63A8; --tint:rgba(30,79,140,.08);
   --maroon:#A8152E; --maroon-2:#8A0F24;
@@ -14,14 +14,14 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.52);
+    --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.64);
     --paper:#0E1727; --paper-2:#16223A; --line:rgba(241,235,226,.12);
     --olive:#8FB4E8; --olive-2:#B0CBF0; --tint:rgba(143,180,232,.12);
     --maroon:#D93A52; --maroon-2:#E85A70; --deep:#08101D; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.52);
+  --ink:#F1EBE2; --ink-soft:rgba(241,235,226,.76); --ink-faint:rgba(241,235,226,.64);
   --paper:#0E1727; --paper-2:#16223A; --line:rgba(241,235,226,.12);
   --olive:#8FB4E8; --olive-2:#B0CBF0; --tint:rgba(143,180,232,.12);
   --maroon:#D93A52; --maroon-2:#E85A70; --deep:#08101D; color-scheme:dark;
