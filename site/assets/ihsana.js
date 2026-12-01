@@ -29,7 +29,7 @@
     '<div class="card-body">'+labelsHTML(a)+'<h3>'+esc(a.title)+'</h3>'+(a.countries?'<p>Countries: '+esc(a.countries)+'</p>':'')+
     '<span class="more">Read the article →</span></div></a>';
   /* case studies are short result cards (number, label, one paragraph); there are no detail pages */
-  const caseCard=c=>'<article class="stat-card"><div class="stat-head"><p class="stat">'+esc(c.stat)+'</p><h3>'+esc(c.label)+'</h3></div><p class="stat-text">'+esc(c.text)+'</p></article>';
+  const caseCard=c=>'<article class="stat-card"><h3 class="stat-label">'+esc(c.label)+'</h3><p class="stat">'+esc(c.stat)+'</p><p class="stat-text">'+esc(c.text)+'</p></article>';
 
   /* ---------- Insights page ---------- */
   const start=$('[data-start-here]');
