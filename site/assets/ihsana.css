@@ -310,5 +310,5 @@ footer.site-footer{padding-block:44px 32px;border-top:1px solid var(--line)}
 .case-calls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .case-calls span{font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--tint);color:var(--olive)}
 .reading .case-note{margin-top:22px;padding-left:18px;border-left:3px solid var(--maroon);font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.5;color:var(--ink)}
-.keyfacts strong{font-family:var(--serif);font-weight:600;color:var(--olive)}
+.case-facts strong{font-family:var(--serif);font-weight:600;color:var(--olive)}
 @media (max-width:900px){.case-grid.two{grid-template-columns:minmax(0,1fr)}}
