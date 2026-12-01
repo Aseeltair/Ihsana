@@ -1,5 +1,5 @@
 /* Ihsana preview · editorial content
-   Sample articles, cases and results are illustrative and clearly labelled.
+   Sample articles are illustrative and clearly labelled. Case studies are real client work (anonymised).
    Text from the developer guide and approved mockups is kept verbatim. */
 
 window.IHSANA_MAQASID = [
@@ -484,72 +484,21 @@ window.IHSANA_ARTICLES = [
 
 window.IHSANA_CASES = [
   {
-    id: 'maternal-health-portfolio',
-    pillar: 'Health',
-    client: 'A Gulf family office',
-    title: 'From dispersed giving to a focused maternal-health portfolio',
-    whatWeDid: 'Mapped seven years of grants against maternal-survival evidence and rebuilt the portfolio around three proven interventions.',
-    result: '$42m committed to a five-year maternal-health programme across six countries.',
-    quote: 'For the first time, our board could explain exactly what our giving was designed to change.',
-    cover: 'assets/health.svg',
-    coverAlt: 'An illustrated atlas of West Africa',
-    date: 'October 2026',
-    duration: 'Seven-month mandate',
-    geography: 'Six OIC countries',
-    tags: ['Health', 'Family office', 'Maternal health', 'Portfolio design'],
-    summary: 'A family office with a long history of generous giving asked us to turn a scattered grant portfolio into a strategy it could govern, explain and measure.',
-    sections: [
-      { h: 'The starting point', html: `<p>The family had given for more than a decade, mostly in response to requests from trusted contacts. The giving was genuine, but it was fragmented: 63 grants across 19 countries, with no shared definition of success.</p><p>The board wanted to preserve the family’s values while making the portfolio easier to oversee. It also wanted the next generation to inherit a strategy, not a folder of receipts.</p>` },
-      { h: 'What we did', html: `<p>We began with a grant audit. Each commitment was mapped against the Maqasid framework, the evidence base for its intervention, and the country context. We then worked with the board to agree a single primary objective: protecting life through maternal and newborn survival.</p><p>From there we designed a five-year portfolio around three proven interventions — skilled birth attendance, emergency obstetric care, and basic newborn care — in six countries where the preventable burden was largest and credible partners existed.</p>` },
-      { h: 'The result', html: `<p>The family committed $42m over five years, concentrated in fewer, larger grants with a shared measurement framework. Every partner reports on the same maternal and newborn survival indicators, and the board reviews the portfolio twice a year.</p><p>The result is not only a clearer strategy. It is a governance model the next generation can inherit and improve.</p>` }
-    ],
-    lessons: ['Concentrate on a primary objective before choosing partners', 'Use the same outcome measures across the portfolio', 'Give the board a small number of decisions it can actually govern'],
-    sampleNote: 'Illustrative sample case study · figures and quotes are for preview only'
+    id: 'portfolio-review',
+    stat: '−50%',
+    label: 'Portfolio review',
+    text: 'We scored a family office’s 80+ grants against our own benchmarks. They cut the ones below the bar, halving the portfolio, and halved the number of countries to focus on what they do best.'
   },
   {
-    id: 'education-pathway',
-    pillar: 'Education',
-    client: 'A private foundation',
-    title: 'Turning an open-ended scholarship fund into a measurable pathway',
-    whatWeDid: 'Consolidated 19 grants into one education strategy with shared metrics and a four-year funding horizon.',
-    result: '12,400 more children in structured schooling; 86% retention at year three.',
-    quote: 'We stopped asking how many scholarships we funded and started asking what happened to the children.',
-    cover: 'assets/education.svg',
-    coverAlt: 'An illustrated atlas of South Asia',
-    date: 'September 2026',
-    duration: 'Five-month mandate',
-    geography: 'Jordan, Lebanon, Pakistan',
-    tags: ['Education', 'Private foundation', 'Scholarships', 'Measurement'],
-    summary: 'A private foundation was funding scholarships in three countries but could not say whether the children it reached stayed in school or learned more.',
-    sections: [
-      { h: 'The starting point', html: `<p>The foundation had a clear instinct: education is one of the highest-return investments a donor can make. But its grants were organised around institutions rather than outcomes. Each partner reported differently, and the board had no way to compare them.</p><p>It also faced a strategic question. Should it fund more children, or fund the same children more fully?</p>` },
-      { h: 'What we did', html: `<p>We consolidated 19 grants into one four-year education strategy. The foundation chose a focused outcome — children in structured schooling with measurable retention — and agreed a common set of indicators with every partner.</p><p>We also built a funding pathway: direct school fees, learning support and a transition-to-work component for older students. The aim was not simply to enrol children, but to keep them learning.</p>` },
-      { h: 'The result', html: `<p>Across the portfolio, 12,400 more children were in structured schooling, with 86% retention at year three. The foundation now receives a single portfolio report and can compare partners on the outcomes that matter.</p><p>The strategy also changed the foundation’s own decisions. It no longer funds a scholarship without asking what happens after the final payment.</p>` }
-    ],
-    lessons: ['Choose one outcome and define it precisely', 'Make partners report on the same measures', 'Fund the transition, not only the entry point'],
-    sampleNote: 'Illustrative sample case study · figures and quotes are for preview only'
+    id: 'evidence-based-strategy',
+    stat: '3 sectors',
+    label: 'Evidence-based strategy',
+    text: 'A UK foundation asked us to refresh their strategy to focus on three sectors. We used data and expert interviews to recommend sectors, and went further, giving them a charity map split into four categories: invest now, could be catalytic, white space to incubate, and do not touch.'
   },
   {
-    id: 'youth-livelihoods',
-    pillar: 'Economy',
-    client: 'An individual donor',
-    title: 'A patient-capital approach to youth livelihoods',
-    whatWeDid: 'Built a blended grant-and-loan portfolio with local partners, staged against employment outcomes.',
-    result: '3,100 young people placed in paid work; 61% still employed after 18 months.',
-    quote: 'The structure let us take a longer view than a single grant cycle usually allows.',
-    cover: 'assets/giving.svg',
-    coverAlt: 'An illustrated atlas of the eastern Mediterranean',
-    date: 'August 2026',
-    duration: 'Nine-month mandate',
-    geography: 'Tunisia, Morocco',
-    tags: ['Economy', 'Individual donor', 'Youth employment', 'Blended finance'],
-    summary: 'An individual donor wanted to support youth employment without creating a dependency on short-term grants. We designed a staged portfolio that combined grants, patient loans and employer partnerships.',
-    sections: [
-      { h: 'The starting point', html: `<p>The donor had funded training programmes before, but struggled to know whether they led to work. Graduates often completed a course and returned to the same labour market that had excluded them.</p><p>The question was structural: how could a philanthropic commitment improve the odds of employment without pretending to be a commercial investor?</p>` },
-      { h: 'What we did', html: `<p>We built a blended portfolio with three components: grants for foundational skills, patient loans for small enterprises that could hire, and employer partnerships that defined the skills actually in demand. Funding was released in stages, tied to employment outcomes.</p><p>Local partners were selected for their hiring networks and their willingness to report on job retention, not only training completion.</p>` },
-      { h: 'The result', html: `<p>3,100 young people were placed in paid work, and 61% were still employed after 18 months. The portfolio is now in its second cohort, with a stronger pipeline of employers and a clearer understanding of which training components predict retention.</p><p>The donor has also gained something less tangible: a structure that allows patience without losing accountability.</p>` }
-    ],
-    lessons: ['Tie funding to employment outcomes, not attendance', 'Use grants where the market will not go', 'Measure retention, not only placement'],
-    sampleNote: 'Illustrative sample case study · figures and quotes are for preview only'
+    id: 'funding-landscape',
+    stat: '£40m',
+    label: 'Funding landscape',
+    text: 'We mapped where health-inequality funding in England goes today, so a new £40m fund deploys where it is needed most.'
   }
 ];

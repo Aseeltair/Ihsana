@@ -25,15 +25,11 @@
     (a.type?'<span class="type">'+esc(a.type)+'</span>':'')+(withCountry&&a.countries?'<span class="country">'+esc(a.countries)+'</span>':'')+'</div>';
   const coverHTML=(src,alt,tag,cls)=>'<div class="cover'+(cls?' '+cls:'')+'">'+(src?'<img src="'+esc(src)+'" alt="'+esc(alt||'')+'" loading="lazy" decoding="async">':'')+(tag?'<span class="tag">'+esc(tag)+'</span>':'')+'</div>';
   const articleHref=a=>'article.html?id='+encodeURIComponent(a.id);
-  const caseHref=c=>'case-study.html?id='+encodeURIComponent(c.id);
   const articleCard=a=>'<a class="article-card" href="'+articleHref(a)+'">'+coverHTML(a.cover,'','Article')+
     '<div class="card-body">'+labelsHTML(a)+'<h3>'+esc(a.title)+'</h3>'+(a.countries?'<p>Countries: '+esc(a.countries)+'</p>':'')+
     '<span class="more">Read the article →</span></div></a>';
-  const caseCard=(c,quote)=>'<a class="case-card" href="'+caseHref(c)+'">'+coverHTML(c.cover,'',c.pillar)+
-    '<div class="card-body"><div class="labels"><span>'+esc(c.pillar)+'</span><span class="type">'+esc(c.client)+'</span></div>'+
-    '<h3>'+esc(c.title)+'</h3><p>'+esc(c.whatWeDid)+'</p><p class="result"><b>Illustrative result:</b> '+esc(c.result)+'</p>'+
-    (quote&&c.quote?'<blockquote>Sample client quote · “'+esc(c.quote)+'”</blockquote>':'')+
-    '<span class="more">Read the case study →</span></div></a>';
+  /* case studies are short result cards (number, label, one paragraph); there are no detail pages */
+  const caseCard=c=>'<article class="stat-card"><p class="stat">'+esc(c.stat)+'</p><h3>'+esc(c.label)+'</h3><p>'+esc(c.text)+'</p></article>';
 
   /* ---------- Insights page ---------- */
   const start=$('[data-start-here]');
@@ -83,7 +79,7 @@
 
   /* ---------- Case Studies page ---------- */
   const caseGrid=$('[data-case-grid]');
-  if(caseGrid)caseGrid.innerHTML=CASES.map(c=>caseCard(c,true)).join('');
+  if(caseGrid)caseGrid.innerHTML=CASES.map(caseCard).join('');
 
   /* ---------- Article page ---------- */
   const artMount=$('[data-article]');
@@ -118,35 +114,8 @@
     }
   }
 
-  /* ---------- Case study page ---------- */
-  const caseMount=$('[data-case-study]');
-  if(caseMount){
-    const id=new URLSearchParams(location.search).get('id');
-    const c=CASES.find(x=>x.id===id)||CASES[0];
-    if(!c){caseMount.innerHTML='<section><div class="wrap"><div class="empty"><b>Case study not found.</b><a class="btn btn-ghost" href="cases.html">Back to Case Studies</a></div></div></section>'}
-    else{
-      document.title=c.title+' · Ihsana';
-      const md=$('meta[name="description"]');if(md)md.setAttribute('content',c.summary||'');
-      const more=CASES.filter(x=>x.id!==c.id);
-      caseMount.innerHTML='<article><header class="article-hero"><div class="wrap">'+
-        '<a class="back-link" href="cases.html">'+BACK+'Back to Case Studies</a>'+
-        '<div class="article-head"><div class="labels"><span>'+esc(c.pillar)+'</span><span class="type">'+esc(c.client)+'</span></div>'+
-        '<h1>'+esc(c.title)+'</h1><p class="dek">'+esc(c.summary)+'</p>'+
-        '<dl class="case-meta"><div><dt>Client</dt><dd>'+esc(c.client)+'</dd></div><div><dt>Duration</dt><dd>'+esc(c.duration)+'</dd></div><div><dt>Geography</dt><dd>'+esc(c.geography)+'</dd></div><div><dt>Date</dt><dd>'+esc(c.date)+'</dd></div></dl>'+
-        '<p class="sample-note" style="margin:0">'+esc(c.sampleNote)+'</p></div>'+
-        '<div class="article-cover">'+coverHTML(c.cover,c.coverAlt,c.pillar)+'</div>'+
-        '</div></header>'+
-        '<section><div class="wrap"><div class="case-body">'+
-          '<div class="result-callout"><span class="eyebrow">The result</span><strong>'+esc(c.result)+'</strong></div>'+
-          c.sections.map(s=>'<div><h2>'+esc(s.h)+'</h2>'+s.html+'</div>').join('')+
-          '<blockquote class="case-quote">“'+esc(c.quote)+'”<footer>— '+esc(c.client)+'</footer></blockquote>'+
-          '<div><h2>What we learned</h2><ul class="lessons">'+c.lessons.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul></div>'+
-          '<div class="case-closing"><p>If you are interested in investing in lasting change and achieving similar results.</p><a class="btn btn-light" href="'+CONTACT+'">Get in Touch '+ARROW+'</a></div>'+
-        '</div></div></section>'+
-        (more.length?'<section class="alt"><div class="wrap"><div class="section-head"><div><span class="eyebrow">More case studies</span><h2>See how other clients give.</h2></div></div><div class="case-grid two">'+more.map(x=>caseCard(x)).join('')+'</div></div></section>':'')+
-        '</article>';
-    }
-  }
+  /* ---------- Case study page (retired: old links go to the case studies list) ---------- */
+  if($('[data-case-study]'))location.replace('cases.html');
 
   /* image viewer (charts and covers) */
   document.addEventListener('click',e=>{
