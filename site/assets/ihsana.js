@@ -115,7 +115,7 @@
     }
   }
 
-  /* ---------- Case study page ---------- */
+  /* ---------- Case study page (same layout as an article) ---------- */
   const caseMount=$('[data-case-study]');
   if(caseMount){
     const id=new URLSearchParams(location.search).get('id');
@@ -124,21 +124,25 @@
     else{
       document.title=c.title+' · Ihsana';
       const md=$('meta[name="description"]');if(md)md.setAttribute('content',c.text||'');
-      const more=CASES.filter(x=>x.id!==c.id);
+      const n=CASES.indexOf(c)+1, more=CASES.filter(x=>x.id!==c.id);
+      const facts='<aside class="keyfacts"><h2>Key facts</h2><ul>'+(c.facts||[]).map(f=>'<li><strong>'+esc(f.n)+'</strong> '+esc(f.l)+'</li>').join('')+'</ul></aside>';
       const res=(c.result||[]).map((r,i)=>'<li>'+esc(r)+(i===0&&c.calls?'<span class="case-calls">'+c.calls.map(k=>'<span>'+esc(k)+'</span>').join('')+'</span>':'')+'</li>').join('');
       caseMount.innerHTML='<article><header class="article-hero"><div class="wrap">'+
         '<a class="back-link" href="cases.html">'+BACK+'Back to Case Studies</a>'+
-        '<div class="article-head"><span class="eyebrow">'+esc(c.eyebrow)+'</span><h1>'+esc(c.title)+'</h1><p class="case-client"><b>Client:</b> '+esc(c.client)+'</p></div>'+
-        '<ul class="case-facts">'+(c.facts||[]).map(f=>'<li><b>'+esc(f.n)+'</b><span>'+esc(f.l)+'</span></li>').join('')+'</ul>'+
-        '</div></header>'+
-        '<section class="tight"><div class="wrap"><div class="case-cols">'+
-          '<div class="case-col"><h2>What we did</h2><ol class="case-list">'+(c.did||[]).map(d=>'<li>'+esc(d)+'</li>').join('')+'</ol></div>'+
-          '<div class="case-col"><h2>'+esc(c.resultTitle||'The result')+'</h2><ul class="case-list">'+res+'</ul>'+(c.resultNote?'<p class="case-note">'+esc(c.resultNote)+'</p>':'')+'</div>'+
-        '</div>'+
-        '<div class="case-closing"><p>If you are interested in investing in lasting change and achieving similar results.</p><a class="btn btn-light" href="'+CONTACT+'">Get in Touch '+ARROW+'</a></div>'+
-        '</div></section>'+
+        '<div class="article-head"><div class="labels"><span>'+esc(c.label)+'</span><span class="type">Case study</span></div>'+
+        '<h1>'+esc(c.title)+'</h1><p class="dek">'+esc(c.client)+'</p>'+
+        '<div class="byline"><span>Case study <strong>'+String(n).padStart(2,'0')+'</strong></span><span>Client anonymised</span></div>'+
+        '</div></div></header>'+
+        '<div class="wrap"><div class="article-body">'+
+          '<div class="reading-block"><div class="reading"><h2>What we did</h2><ol>'+(c.did||[]).map(d=>'<li>'+esc(d)+'</li>').join('')+'</ol></div>'+facts+'</div>'+
+          '<div class="reading-block"><div class="reading"><h2>'+esc(c.resultTitle||'The result')+'</h2><ul>'+res+'</ul>'+(c.resultNote?'<p class="case-note">'+esc(c.resultNote)+'</p>':'')+'</div><div></div></div>'+
+        '</div></div>'+
         (more.length?'<section class="alt"><div class="wrap"><div class="section-head"><div><span class="eyebrow">More case studies</span><h2>See how other clients give.</h2></div></div><div class="case-grid two">'+more.map(caseCard).join('')+'</div></div></section>':'')+
-        '</article>';
+        '<section class="tight"><div class="wrap"><div class="continue"><div><span class="eyebrow">Continue with Ihsana</span><h2>If you are interested in investing in lasting change and achieving similar results.</h2></div><div class="continue-links">'+
+          '<a href="'+CONTACT+'"><div><span>Planning your giving?</span>Get in Touch</div>'+ARROW+'</a>'+
+          '<a href="methodology.html"><div><span>How we work</span>Read our methodology</div>'+ARROW+'</a>'+
+          '<a href="'+DASH+'" target="_blank" rel="noopener"><div><span>Explore the data</span>Priorities Dashboard</div>'+ARROW+'</a>'+
+        '</div></div></div></section></article>';
     }
   }
 
