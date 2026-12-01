@@ -25,9 +25,9 @@
 .cm-form{display:grid;gap:14px;position:relative}
 .cm-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .cm-form label{display:grid;gap:7px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
-.cm-form input,.cm-form select,.cm-form textarea{font:inherit;font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:12px 18px;width:100%;min-width:0}
+.cm-form input,.cm-form select,.cm-form textarea{font:inherit;font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 16px;width:100%;min-width:0}
 .cm-form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px;cursor:pointer}
-.cm-form textarea{border-radius:18px;resize:vertical;min-height:96px}
+.cm-form textarea{border-radius:12px;resize:vertical;min-height:96px}
 .cm-form input:focus,.cm-form select:focus,.cm-form textarea:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 3px var(--tint)}
 .cm-form [aria-invalid="true"]{border-color:var(--maroon)}
 .cm-note{margin:0;font-size:13px;color:var(--ink-faint)}
