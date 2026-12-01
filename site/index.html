@@ -248,7 +248,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media (max-width:860px){.compass-grid{grid-template-columns:1fr;gap:28px}}
 /* 7 · client stories */
 .case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
-.stat-card{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:18px;background:var(--paper);padding:22px 24px 24px}
+.stat-card{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:18px;background:var(--paper);padding:22px 24px 24px;color:inherit;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}
+.stat-card:hover{border-color:var(--olive);box-shadow:0 14px 34px -20px rgba(20,41,74,.4);transform:translateY(-3px)}
 .stat-label{align-self:flex-start;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.04em;line-height:1.4;padding:3px 10px;border-radius:999px;background:var(--tint);color:var(--olive)}
 .stat-card .stat{font-family:var(--serif);font-size:clamp(34px,3.2vw,42px);line-height:1.05;color:var(--olive);margin:2px 0 0;letter-spacing:-.01em}
 .stat-text{font-size:15px;line-height:1.6;color:var(--ink-soft);margin:0}
@@ -949,11 +950,11 @@ if('IntersectionObserver' in window && !reduce){
   draw();show(start,!!param);
 })();
 
-/* 5c · client stories (data: IHSANA_CASES in assets/content.js; all shown as result cards, no detail pages) */
+/* 5c · client stories (data: IHSANA_CASES in assets/content.js; each card opens case-study.html) */
 (function(){
   const g=$('#homeCases');if(!g)return;
-  g.innerHTML=(window.IHSANA_CASES||[]).map(c=>`<article class="stat-card">
-    <h3 class="stat-label">${esc(c.label)}</h3><p class="stat">${esc(c.stat)}</p><p class="stat-text">${esc(c.text)}</p></article>`).join('');
+  g.innerHTML=(window.IHSANA_CASES||[]).map(c=>`<a class="stat-card" href="case-study.html?id=${encodeURIComponent(c.id)}">
+    <h3 class="stat-label">${esc(c.label)}</h3><p class="stat">${esc(c.stat)}</p><p class="stat-text">${esc(c.text)}</p><span class="ins-more">Read the case study →</span></a>`).join('');
 })();
 
 /* 6 · insights (articles live in IHSANA_ARTICLES in assets/content.js; the 3 newest are shown) */

@@ -28,8 +28,9 @@
   const articleCard=a=>'<a class="article-card" href="'+articleHref(a)+'">'+coverHTML(a.cover,'','Article')+
     '<div class="card-body">'+labelsHTML(a)+'<h3>'+esc(a.title)+'</h3>'+(a.countries?'<p>Countries: '+esc(a.countries)+'</p>':'')+
     '<span class="more">Read the article →</span></div></a>';
-  /* case studies are short result cards (number, label, one paragraph); there are no detail pages */
-  const caseCard=c=>'<article class="stat-card"><h3 class="stat-label">'+esc(c.label)+'</h3><p class="stat">'+esc(c.stat)+'</p><p class="stat-text">'+esc(c.text)+'</p></article>';
+  /* case studies: a result card per case, linking to its detail page (content: IHSANA_CASES in content.js) */
+  const caseHref=c=>'case-study.html?id='+encodeURIComponent(c.id);
+  const caseCard=c=>'<a class="stat-card" href="'+caseHref(c)+'"><h3 class="stat-label">'+esc(c.label)+'</h3><p class="stat">'+esc(c.stat)+'</p><p class="stat-text">'+esc(c.text)+'</p><span class="more">Read the case study →</span></a>';
 
   /* ---------- Insights page ---------- */
   const start=$('[data-start-here]');
@@ -114,8 +115,32 @@
     }
   }
 
-  /* ---------- Case study page (retired: old links go to the case studies list) ---------- */
-  if($('[data-case-study]'))location.replace('cases.html');
+  /* ---------- Case study page ---------- */
+  const caseMount=$('[data-case-study]');
+  if(caseMount){
+    const id=new URLSearchParams(location.search).get('id');
+    const c=CASES.find(x=>x.id===id)||CASES[0];
+    if(!c){caseMount.innerHTML='<section><div class="wrap"><div class="empty"><b>Case study not found.</b><a class="btn btn-ghost" href="cases.html">Back to Case Studies</a></div></div></section>'}
+    else{
+      document.title=c.title+' · Ihsana';
+      const md=$('meta[name="description"]');if(md)md.setAttribute('content',c.text||'');
+      const more=CASES.filter(x=>x.id!==c.id);
+      const res=(c.result||[]).map((r,i)=>'<li>'+esc(r)+(i===0&&c.calls?'<span class="case-calls">'+c.calls.map(k=>'<span>'+esc(k)+'</span>').join('')+'</span>':'')+'</li>').join('');
+      caseMount.innerHTML='<article><header class="article-hero"><div class="wrap">'+
+        '<a class="back-link" href="cases.html">'+BACK+'Back to Case Studies</a>'+
+        '<div class="article-head"><span class="eyebrow">'+esc(c.eyebrow)+'</span><h1>'+esc(c.title)+'</h1><p class="case-client"><b>Client:</b> '+esc(c.client)+'</p></div>'+
+        '<ul class="case-facts">'+(c.facts||[]).map(f=>'<li><b>'+esc(f.n)+'</b><span>'+esc(f.l)+'</span></li>').join('')+'</ul>'+
+        '</div></header>'+
+        '<section class="tight"><div class="wrap"><div class="case-cols">'+
+          '<div class="case-col"><h2>What we did</h2><ol class="case-list">'+(c.did||[]).map(d=>'<li>'+esc(d)+'</li>').join('')+'</ol></div>'+
+          '<div class="case-col"><h2>'+esc(c.resultTitle||'The result')+'</h2><ul class="case-list">'+res+'</ul>'+(c.resultNote?'<p class="case-note">'+esc(c.resultNote)+'</p>':'')+'</div>'+
+        '</div>'+
+        '<div class="case-closing"><p>If you are interested in investing in lasting change and achieving similar results.</p><a class="btn btn-light" href="'+CONTACT+'">Get in Touch '+ARROW+'</a></div>'+
+        '</div></section>'+
+        (more.length?'<section class="alt"><div class="wrap"><div class="section-head"><div><span class="eyebrow">More case studies</span><h2>See how other clients give.</h2></div></div><div class="case-grid two">'+more.map(caseCard).join('')+'</div></div></section>':'')+
+        '</article>';
+    }
+  }
 
   /* image viewer (charts and covers) */
   document.addEventListener('click',e=>{

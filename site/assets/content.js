@@ -482,23 +482,86 @@ window.IHSANA_ARTICLES = [
   }
 ];
 
+/* Case studies: wording taken verbatim from Hassan's pitch deck (slides 5-8, December 2026). Clients are anonymised. */
 window.IHSANA_CASES = [
   {
     id: 'portfolio-review',
     stat: '−50%',
     label: 'Portfolio review',
-    text: 'We scored a family office’s 80+ grants against our own benchmarks. They cut the ones below the bar, halving the portfolio, and halved the number of countries to focus on what they do best.'
+    text: 'We scored a family office’s 80+ grants against their benchmarks. They cut the ones below the bar, halving the portfolio, and halved their countries to focus on what they do best.',
+    eyebrow: 'Case study 01 · Portfolio review',
+    title: 'Working with a family office to make their giving portfolio more impactful',
+    client: 'A family office giving zakat and sadaqah in 20+ countries',
+    facts: [
+      { n: '80+', l: 'grants scored' },
+      { n: '8', l: 'portfolio areas benchmarked' },
+      { n: '190+', l: 'benchmarks, 21 countries' },
+      { n: '−50%', l: 'grants and countries' }
+    ],
+    did: [
+      'Interviewed the leadership, from the CEO to the family council, to agree what success means',
+      'Set a 1× benchmark for each area: cash for livelihoods, a year of school for education, the cheapest proven way to save a life for health',
+      'Scored every grant on delivery, value for money, sustainability and spiritual impact'
+    ],
+    resultTitle: 'The result',
+    result: [
+      'Found which grants deliver impact, and which don’t',
+      'Moved money out of grants below the bar into those beating it',
+      'Portfolio and countries halved, to focus on what works'
+    ]
   },
   {
-    id: 'evidence-based-strategy',
+    id: 'investment-strategy',
     stat: '3 sectors',
     label: 'Evidence-based strategy',
-    text: 'A UK foundation asked us to refresh their strategy to focus on three sectors. We used data and expert interviews to recommend sectors, and went further, giving them a charity map split into four categories: invest now, could be catalytic, white space to incubate, and do not touch.'
+    text: 'A UK foundation now focuses on three sectors, with every charity sorted into: invest now, could be catalytic, white space to incubate, and do not touch.',
+    eyebrow: 'Case study 02 · Investment strategy',
+    title: 'Writing a foundation’s investment strategy for the next five years',
+    client: 'A UK foundation investing in Muslim-led organisations for the good of wider society',
+    facts: [
+      { n: '5 years', l: 'investment strategy' },
+      { n: 'UK-wide', l: 'view of society’s needs' },
+      { n: '21', l: 'expert interviews' },
+      { n: '16 → 3', l: 'sectors in focus' }
+    ],
+    did: [
+      'Looked across the whole of UK society: 16 sectors, the evidence, expert interviews and a public poll',
+      'Scored each sector on need, severity, neglectedness and where Muslim-led work adds most',
+      'Narrowed 16 sectors to the three where the foundation can do the most good'
+    ],
+    resultTitle: 'The result',
+    result: [
+      'A five-year strategy built on three sectors, with every charity sorted into one of four calls:',
+      'Every pound in the next five years tied to evidence'
+    ],
+    calls: ['Invest now', 'Could be catalytic', 'White space', 'Do not touch']
   },
   {
     id: 'funding-landscape',
     stat: '£40m',
     label: 'Funding landscape',
-    text: 'We mapped where health-inequality funding in England goes today, so a new £40m fund deploys where it is needed most.'
+    text: 'We mapped where health-inequality funding in England goes today, so a new £40m fund deploys where it is needed most.',
+    eyebrow: 'Case study 03 · Funding landscape',
+    title: 'Showing a £40m fund where the gaps are, and where to fund',
+    client: 'A new £40m national fund to reduce health inequalities in England',
+    facts: [
+      { n: '91,861', l: 'grants analysed' },
+      { n: '£270.8m', l: 'health-inequality funding mapped' },
+      { n: '205', l: 'funders' },
+      { n: '£40m', l: 'new fund to aim' }
+    ],
+    did: [
+      'Coded every 2024 charitable grant in England by who it reaches and what it pays for',
+      'Mapped the money by place, by group and by size of charity',
+      'Profiled the 25 largest funders: how they fund, and why'
+    ],
+    resultTitle: 'What we found',
+    result: [
+      '47.6% comes from just ten funders',
+      'London gets 5.6× more per resident than the East Midlands',
+      'Only 3.4% reaches charities under £100k',
+      'Healthy behaviours and lifestyle get just 3.3%'
+    ],
+    resultNote: 'So the £40m funds what others don’t: the places, groups and small charities left behind.'
   }
 ];
